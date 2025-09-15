@@ -226,14 +226,15 @@ public class DialogueManager : MonoBehaviour
                 Debug.Log("Dialogue 1 displayed");
 
                 // Try to find the heat pump object
-                if (heatPump == null)
-                {
-                    heatPump = FindObjectByTagWithRetry("heatpump");
-                }
+                    
+
                 break;
 
             case 1:
                 // Add functionality for dialogue 2 here
+
+                heatPump = FindObjectByTagWithRetry("heatpump");
+                
                 Debug.Log("Dialogue 2 displayed");
 
                 // Heat pump material should turn into the hologram shader material
@@ -271,26 +272,8 @@ public class DialogueManager : MonoBehaviour
                     }
                 }
 
-                // Find and activate winter/summer toggle objects
-                if (winterToggle == null)
-                {
-                  
-                    if (winterToggle != null)
-                    {
-                        winterToggle.SetActive(true);
-                        Debug.Log("Winter toggle activated");
-                    }
-                }
-
-                if (summerToggle == null)
-                {
-                    
-                    if (summerToggle != null)
-                    {
-                        summerToggle.SetActive(true);
-                        Debug.Log("Summer toggle activated");
-                    }
-                }
+                winterToggle.SetActive(true);
+                summerToggle.SetActive(true);
                 break;
 
             case 3:
