@@ -22,7 +22,7 @@ public class DialogueManager : MonoBehaviour
     // Reference to winter/summer toggle objects
     public GameObject winterToggle;
     public GameObject summerToggle;
-
+    public GameObject thermostatToggle;
 
     [Header("Typewriter Effect")]
     public float typingSpeed = 0.05f; // Time between characters
@@ -318,6 +318,12 @@ public class DialogueManager : MonoBehaviour
                         Debug.Log("AC unit material restored to default");
                     }
                 }
+                break;
+
+            case 5:
+                // This will be called when moving to the next dialogue after case 3
+                // Turn air conditioner material back to default
+                thermostatToggle.SetActive(true);
                 break;
         }
     }
