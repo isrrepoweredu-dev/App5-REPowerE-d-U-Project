@@ -9,6 +9,9 @@ TagManager:
   - spawned
   - acunit
   - heatpump
+  - radiator
+  - bathtub
+  - watertank
   layers:
   - Default
   - TransparentFX

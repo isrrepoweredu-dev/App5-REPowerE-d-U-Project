@@ -10,6 +10,7 @@ public class dialoguewater : MonoBehaviour
     public TextMeshProUGUI dialogueText; // Changed to TMP
     public Button nextButton;
     public TextMeshProUGUI nextButtonText; // Changed to TMP
+    public GameObject moreinfoToggle;
 
     [Header("Materials")]
     public Material heatPumpDefaultMat;
@@ -237,12 +238,50 @@ public class dialoguewater : MonoBehaviour
             case 2:
                 // Add functionality for dialogue 3 here
                 Debug.Log("Dialogue 3 displayed");
-                break;
+                if (heatPump != null && shaderHologram != null)
+                {
+                    Renderer heatPumpRenderer = heatPump.GetComponent<Renderer>();
+                    heatPumpRenderer.material = shaderHologram;
+                }
+                    break;
 
             case 3:
                 // Add functionality for dialogue 4 here
                 Debug.Log("Dialogue 4 displayed");
+                
+                if (watertank != null && shaderHologram != null)
+                {
+                    Renderer watertankRenderer = watertank.GetComponent<Renderer>();
+                    watertankRenderer.material = shaderHologram;
+                }
                 break;
+            case 4:
+                if (heatPump != null && shaderHologram != null)
+                {
+                    Renderer heatPumpRenderer = heatPump.GetComponent<Renderer>();
+                    heatPumpRenderer.material = heatPumpDefaultMat;
+                }
+
+                break;
+            case 5:
+                if (heatPump != null && shaderHologram != null)
+                {
+                    Renderer watertankRenderer = watertank.GetComponent<Renderer>();
+                    watertankRenderer.material = watertankDefaultMat;
+                }
+                Renderer radiatorRenderer = radiator.GetComponent<Renderer>();
+                radiatorRenderer.material = shaderHologram;
+                Renderer bathtubRenderer = bathtub.GetComponent<Renderer>();
+                bathtubRenderer.material = shaderHologram;
+                break;
+            case 6:
+                moreinfoToggle.SetActive(true);
+
+                break;
+            case 7:
+                
+                break;
+
         }
     }
 
