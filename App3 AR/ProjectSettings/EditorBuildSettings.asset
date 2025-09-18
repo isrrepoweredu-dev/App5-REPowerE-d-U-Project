@@ -5,15 +5,21 @@ EditorBuildSettings:
   m_ObjectHideFlags: 0
   serializedVersion: 2
   m_Scenes:
-  - enabled: 1
+  - enabled: 0
     path: Assets/Scenes/MainMenu.unity
     guid: 679f06d231386574cb0c637fdcc15a93
-  - enabled: 1
+  - enabled: 0
     path: Assets/Scenes/ChooseMenu.unity
     guid: 3ad9c042fc3a1ae4d9dc0f033cf9756f
-  - enabled: 1
+  - enabled: 0
     path: Assets/Scenes/Airtoair.unity
     guid: 458c85976e83b4844a86d244fe28d270
+  - enabled: 0
+    path: Assets/Scenes/Batterystorage.unity
+    guid: cc8285c0f457ac840b542b1ef134f239
+  - enabled: 1
+    path: Assets/Scenes/Airtowater.unity
+    guid: 295af2a1b1b34cd4a804d434e9df4463
   m_configObjects:
     UnityEditor.XR.ARCore.ARCoreSettings: {fileID: 11400000, guid: ca0b5e06c36ef1b4c9b4f0f7c7efb7cf, type: 2}
     com.unity.xr.arfoundation.simulation_settings: {fileID: 11400000, guid: 8af60b9ee7595e149b4198df74e3e04d, type: 2}
