@@ -12,6 +12,13 @@ public class dialoguebattery : MonoBehaviour
     public TextMeshProUGUI dialogueText; // Changed to TMP
     public Button nextButton;
     public TextMeshProUGUI nextButtonText; // Changed to TMP
+    public GameObject moreinfoToggle;
+
+    [Header("Materials")]
+    public Material sunboyDefaultMat;
+    public Material eletricalpanelDefaultMat;
+    public Material batteryDefaultMat;
+    public Material shaderHologram;
 
     [Header("Typewriter Effect")]
     public float typingSpeed = 0.05f; // Time between characters
@@ -23,6 +30,10 @@ public class dialoguebattery : MonoBehaviour
     private int currentDialogueIndex = 0;
     private bool isTyping = false;
     private Coroutine typingCoroutine;
+
+    private GameObject sunboy;
+    private GameObject powerwall;
+    private GameObject eletricalpanel;
 
 
     void Start()
@@ -43,7 +54,41 @@ public class dialoguebattery : MonoBehaviour
         currentDialogueIndex = 0;
         ShowDialogue(currentDialogueIndex);
     }
+    private GameObject FindObjectByTagWithRetry(string tag, int maxRetries = 10, float retryDelay = 0.5f)
+    {
+        GameObject obj = GameObject.FindGameObjectWithTag(tag);
 
+        if (obj == null)
+        {
+            Debug.LogWarning($"Object with tag '{tag}' not found. Will retry {maxRetries} times...");
+            StartCoroutine(RetryFindObject(tag, maxRetries, retryDelay));
+        }
+
+        return obj;
+    }
+
+    private IEnumerator RetryFindObject(string tag, int maxRetries, float retryDelay)
+    {
+        int retryCount = 0;
+        GameObject obj = null;
+
+        while (obj == null && retryCount < maxRetries)
+        {
+            yield return new WaitForSeconds(retryDelay);
+            obj = GameObject.FindGameObjectWithTag(tag);
+            retryCount++;
+
+            if (obj != null)
+            {
+                Debug.Log($"Successfully found object with tag '{tag}' after {retryCount} retries");
+            }
+        }
+
+        if (obj == null)
+        {
+            Debug.LogError($"Failed to find object with tag '{tag}' after {maxRetries} retries");
+        }
+    }
     private void ShowDialogue(int index)
     {
         if (dialogues == null || index < 0 || index >= dialogues.Length)
@@ -55,11 +100,89 @@ public class dialoguebattery : MonoBehaviour
         // Disable next button while typing
         if (nextButton != null)
         {
-            nextButton.interactable = false;
+            //nextButton.interactable = false;
         }
 
-        // Start the typewriter effect
-        if (typingCoroutine != null)
+        if(index == 4)
+        {
+            // Turn heat pump material back to its default material
+            if (powerwall != null && batteryDefaultMat != null)
+            {
+                Renderer heatPumpRenderer = powerwall.GetComponent<Renderer>();
+                if (heatPumpRenderer != null)
+                {
+                    heatPumpRenderer.material = shaderHologram;
+                    Debug.Log("Heat pump material restored to default");
+                }
+            }
+        }
+
+        if (index == 6)
+        {
+            // Turn heat pump material back to its default material
+            if (powerwall != null && batteryDefaultMat != null)
+            {
+                Renderer heatPumpRenderer = powerwall.GetComponent<Renderer>();
+                if (heatPumpRenderer != null)
+                {
+                    heatPumpRenderer.material = batteryDefaultMat;
+                    Debug.Log("Heat pump material restored to default");
+                }
+            }
+
+            if (sunboy != null && sunboyDefaultMat != null)
+            {
+                Renderer heatPumpRenderer = sunboy.GetComponent<Renderer>();
+                if (heatPumpRenderer != null)
+                {
+                    heatPumpRenderer.material = shaderHologram;
+                    Debug.Log("Heat pump material restored to default");
+                }
+            }
+        }
+
+        if (index == 8)
+        {
+
+            if (sunboy != null && sunboyDefaultMat != null)
+            {
+                Renderer heatPumpRenderer = sunboy.GetComponent<Renderer>();
+                if (heatPumpRenderer != null)
+                {
+                    heatPumpRenderer.material = sunboyDefaultMat;
+                    Debug.Log("Heat pump material restored to default");
+                }
+            }
+            if (eletricalpanel != null && eletricalpanelDefaultMat != null)
+            {
+                Renderer heatPumpRenderer = eletricalpanel.GetComponent<Renderer>();
+                if (heatPumpRenderer != null)
+                {
+                    heatPumpRenderer.material = shaderHologram;
+                    Debug.Log("Heat pump material restored to default");
+                }
+            }
+
+        }
+
+        if (index == 10)
+        {
+            if (eletricalpanel != null && eletricalpanelDefaultMat != null)
+            {
+                Renderer heatPumpRenderer = eletricalpanel.GetComponent<Renderer>();
+                if (heatPumpRenderer != null)
+                {
+                    heatPumpRenderer.material = eletricalpanelDefaultMat;
+                    Debug.Log("Heat pump material restored to default");
+                }
+            }
+
+            moreinfoToggle.SetActive(true);
+
+        }
+
+            // Start the typewriter effect
+            if (typingCoroutine != null)
         {
             StopCoroutine(typingCoroutine);
         }
@@ -180,6 +303,9 @@ public class dialoguebattery : MonoBehaviour
             case 1:
                 // Add functionality for dialogue 2 here
                 Debug.Log("Dialogue 2 displayed");
+                sunboy = FindObjectByTagWithRetry("sunboy");
+                powerwall = FindObjectByTagWithRetry("powerwall");
+                eletricalpanel = FindObjectByTagWithRetry("epanel");
                 break;
 
             case 2:

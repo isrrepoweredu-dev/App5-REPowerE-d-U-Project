@@ -12,6 +12,9 @@ TagManager:
   - radiator
   - bathtub
   - watertank
+  - sunboy
+  - powerwall
+  - epanel
   layers:
   - Default
   - TransparentFX

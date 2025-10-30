@@ -65,7 +65,59 @@ public class dialoguewater : MonoBehaviour
         // Disable next button while typing
         if (nextButton != null)
         {
-            nextButton.interactable = false;
+            //ENABLE TO UPDATE
+            //nextButton.interactable = false;
+        }
+
+        if (index == 2)
+        {
+            if (heatPump != null && shaderHologram != null)
+            {
+                Renderer heatPumpRenderer = heatPump.GetComponent<Renderer>();
+                heatPumpRenderer.material = shaderHologram;
+            }
+        }
+
+        if(index == 4)
+        {
+            if (heatPump != null && shaderHologram != null)
+            {
+                Renderer heatPumpRenderer = heatPump.GetComponent<Renderer>();
+                heatPumpRenderer.material = heatPumpDefaultMat;
+            }
+            if (watertank != null && shaderHologram != null)
+            {
+                Renderer watertankRenderer = watertank.GetComponent<Renderer>();
+                watertankRenderer.material = shaderHologram;
+            }
+        }
+
+        if (index == 6)
+        {
+            if (watertank != null && shaderHologram != null)
+            {
+                Renderer watertankRenderer = watertank.GetComponent<Renderer>();
+                watertankRenderer.material = watertankDefaultMat;
+            }
+            Renderer radiatorRenderer = radiator.GetComponent<Renderer>();
+            radiatorRenderer.material = shaderHologram;
+        }
+
+        if(index == 8)
+        {
+            Renderer bathtubRenderer = bathtub.GetComponent<Renderer>();
+            bathtubRenderer.material = shaderHologram;
+
+            Renderer radiatorRenderer = radiator.GetComponent<Renderer>();
+            radiatorRenderer.material = radiatorDefaultMat;
+
+        }
+
+        if(index == 10)
+        {
+            Renderer bathtubRenderer = bathtub.GetComponent<Renderer>();
+            bathtubRenderer.material = bathtubDefaultMat;
+            moreinfoToggle.SetActive(true);
         }
 
         // Start the typewriter effect
@@ -238,49 +290,11 @@ public class dialoguewater : MonoBehaviour
             case 2:
                 // Add functionality for dialogue 3 here
                 Debug.Log("Dialogue 3 displayed");
-                if (heatPump != null && shaderHologram != null)
-                {
-                    Renderer heatPumpRenderer = heatPump.GetComponent<Renderer>();
-                    heatPumpRenderer.material = shaderHologram;
-                }
+                
                     break;
-
-            case 3:
-                // Add functionality for dialogue 4 here
-                Debug.Log("Dialogue 4 displayed");
+        
                 
-                if (watertank != null && shaderHologram != null)
-                {
-                    Renderer watertankRenderer = watertank.GetComponent<Renderer>();
-                    watertankRenderer.material = shaderHologram;
-                }
-                break;
-            case 4:
-                if (heatPump != null && shaderHologram != null)
-                {
-                    Renderer heatPumpRenderer = heatPump.GetComponent<Renderer>();
-                    heatPumpRenderer.material = heatPumpDefaultMat;
-                }
-
-                break;
-            case 5:
-                if (heatPump != null && shaderHologram != null)
-                {
-                    Renderer watertankRenderer = watertank.GetComponent<Renderer>();
-                    watertankRenderer.material = watertankDefaultMat;
-                }
-                Renderer radiatorRenderer = radiator.GetComponent<Renderer>();
-                radiatorRenderer.material = shaderHologram;
-                Renderer bathtubRenderer = bathtub.GetComponent<Renderer>();
-                bathtubRenderer.material = shaderHologram;
-                break;
-            case 6:
-                moreinfoToggle.SetActive(true);
-
-                break;
-            case 7:
-                
-                break;
+             
 
         }
     }

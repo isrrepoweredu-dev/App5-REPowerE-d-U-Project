@@ -67,11 +67,108 @@ public class DialogueManager : MonoBehaviour
         // Disable next button while typing
         if (nextButton != null)
         {
-            nextButton.interactable = false;
+            //nextButton.interactable = false;
         }
 
-        // Start the typewriter effect
-        if (typingCoroutine != null)
+        if (index == 2)
+        {
+            heatPump = FindObjectByTagWithRetry("heatpump");
+
+            Debug.Log("Dialogue 2 displayed");
+
+            // Heat pump material should turn into the hologram shader material
+            if (heatPump != null && shaderHologram != null)
+            {
+                Renderer heatPumpRenderer = heatPump.GetComponent<Renderer>();
+                if (heatPumpRenderer != null)
+                {
+                    heatPumpRenderer.material = shaderHologram;
+                    Debug.Log("Heat pump material changed to hologram");
+                }
+                else
+                {
+                    Debug.LogError("Heat pump object has no Renderer component");
+                }
+            }
+            else
+            {
+                Debug.LogError("Heat pump object or hologram material not found");
+            }
+            
+        }
+
+        if(index == 3)
+        {
+            // Add functionality for dialogue 3 here
+            Debug.Log("Dialogue 3 displayed");
+
+            
+
+            winterToggle.SetActive(true);
+            summerToggle.SetActive(true);
+        }
+
+        if(index == 4)
+        {
+            // Turn heat pump material back to its default material
+            if (heatPump != null && heatPumpDefaultMat != null)
+            {
+                Renderer heatPumpRenderer = heatPump.GetComponent<Renderer>();
+                if (heatPumpRenderer != null)
+                {
+                    heatPumpRenderer.material = heatPumpDefaultMat;
+                    Debug.Log("Heat pump material restored to default");
+                }
+            }
+
+            // Try to find the AC unit object
+            if (acIndoor == null)
+            {
+                acIndoor = FindObjectByTagWithRetry("acunit");
+            }
+
+            // Turn air conditioner material to the hologram material
+            if (acIndoor != null && shaderHologram != null)
+            {
+                Renderer acRenderer = acIndoor.GetComponent<Renderer>();
+                if (acRenderer != null)
+                {
+                    acRenderer.material = shaderHologram;
+                    Debug.Log("AC unit material changed to hologram");
+                }
+                else
+                {
+                    Debug.LogError("AC unit object has no Renderer component");
+                }
+            }
+            else
+            {
+                Debug.LogError("AC unit object or hologram material not found");
+            }
+        }
+
+        if (index == 5)
+        {
+            // This will be called when moving to the next dialogue after case 3
+            // Turn air conditioner material back to default
+            thermostatToggle.SetActive(true);
+
+        }
+
+        if(index == 6)
+        {
+            if (acIndoor != null && acIndoorDefaultMat != null)
+            {
+                Renderer acRenderer = acIndoor.GetComponent<Renderer>();
+                if (acRenderer != null)
+                {
+                    acRenderer.material = acIndoorDefaultMat;
+                    Debug.Log("AC unit material restored to default");
+                }
+            }
+        }
+            // Start the typewriter effect
+            if (typingCoroutine != null)
         {
             StopCoroutine(typingCoroutine);
         }
@@ -232,98 +329,28 @@ public class DialogueManager : MonoBehaviour
 
             case 1:
                 // Add functionality for dialogue 2 here
-
-                heatPump = FindObjectByTagWithRetry("heatpump");
-                
-                Debug.Log("Dialogue 2 displayed");
-
-                // Heat pump material should turn into the hologram shader material
-                if (heatPump != null && shaderHologram != null)
-                {
-                    Renderer heatPumpRenderer = heatPump.GetComponent<Renderer>();
-                    if (heatPumpRenderer != null)
-                    {
-                        heatPumpRenderer.material = shaderHologram;
-                        Debug.Log("Heat pump material changed to hologram");
-                    }
-                    else
-                    {
-                        Debug.LogError("Heat pump object has no Renderer component");
-                    }
-                }
-                else
-                {
-                    Debug.LogError("Heat pump object or hologram material not found");
-                }
                 break;
 
+
             case 2:
-                // Add functionality for dialogue 3 here
-                Debug.Log("Dialogue 3 displayed");
-
-                // Turn heat pump material back to its default material
-                if (heatPump != null && heatPumpDefaultMat != null)
-                {
-                    Renderer heatPumpRenderer = heatPump.GetComponent<Renderer>();
-                    if (heatPumpRenderer != null)
-                    {
-                        heatPumpRenderer.material = heatPumpDefaultMat;
-                        Debug.Log("Heat pump material restored to default");
-                    }
-                }
-
-                winterToggle.SetActive(true);
-                summerToggle.SetActive(true);
+                
                 break;
 
             case 3:
                 // Add functionality for dialogue 4 here
                 Debug.Log("Dialogue 4 displayed");
 
-                // Try to find the AC unit object
-                if (acIndoor == null)
-                {
-                    acIndoor = FindObjectByTagWithRetry("acunit");
-                }
-
-                // Turn air conditioner material to the hologram material
-                if (acIndoor != null && shaderHologram != null)
-                {
-                    Renderer acRenderer = acIndoor.GetComponent<Renderer>();
-                    if (acRenderer != null)
-                    {
-                        acRenderer.material = shaderHologram;
-                        Debug.Log("AC unit material changed to hologram");
-                    }
-                    else
-                    {
-                        Debug.LogError("AC unit object has no Renderer component");
-                    }
-                }
-                else
-                {
-                    Debug.LogError("AC unit object or hologram material not found");
-                }
+                
                 break;
 
             case 4:
                 // This will be called when moving to the next dialogue after case 3
                 // Turn air conditioner material back to default
-                if (acIndoor != null && acIndoorDefaultMat != null)
-                {
-                    Renderer acRenderer = acIndoor.GetComponent<Renderer>();
-                    if (acRenderer != null)
-                    {
-                        acRenderer.material = acIndoorDefaultMat;
-                        Debug.Log("AC unit material restored to default");
-                    }
-                }
+               
                 break;
 
             case 5:
-                // This will be called when moving to the next dialogue after case 3
-                // Turn air conditioner material back to default
-                thermostatToggle.SetActive(true);
+                
                 break;
         }
     }

@@ -259,7 +259,7 @@ MonoBehaviour:
   bathtubDefaultMat: {fileID: 8007011736908305094, guid: 68c0a1a55e61eef43b526872a57285bf, type: 3}
   watertankDefaultMat: {fileID: 6353870245669521856, guid: a7fe7f7b12e859a47be9272c5c4b63ea, type: 3}
   shaderHologram: {fileID: 2100000, guid: 990a06ffeda43734e864d545330e132e, type: 2}
-  typingSpeed: 0.05
+  typingSpeed: 1e-15
   dialogues:
   - First, look for flat surfaces on your room, and wait for green surfaces to load
     and show up on the screen. You can then tap in which surface you want to display
@@ -267,20 +267,32 @@ MonoBehaviour:
   - You can move, rotate and scale the model using touch gestures. When you're satisfied,
     tap the Model Manipulation toggle to disable movement and lock the system in
     place. You can turn manipulation back on later to reposition the model.
-  - This model shows key components of an air-to-water heat pump system. This system
-    extracts heat from the outside air to warm water, which is then used for space
-    heating and domestic hot water.
-  - The exterior heat pump unit absorbs thermal energy from the ambient air. This
-    heat is transferred to a refrigerant circuit and is then used to heat water in
-    the storage tank.
-  - This insulated tank stores water that has been heated by the heat pump. It holds
-    the hot water until it is needed for either home heating or domestic use.
-  - Hot water from the storage tank is circulated to radiators. The radiator transfers
-    the heat from the water into the air to warm the room.
-  - Hot water from the storage tank is also supplied for domestic uses, such as filling
-    a bathtub, providing an efficient supply of hot water.
-  - By pressing the button "More Info" you will be able to see a explanatory diagram
-    representating the full system of the Air-to-Water Heat Pump.
+  - This air-to-water system extracts heat from the outside air and transfers it
+    to water instead of air, supplying energy for household heating and hot water
+    needs. It uses refrigerant-based cycles to maintain performance even in cold
+    conditions.
+  - Air-to-water systems are highly efficient, especially when paired with underfloor
+    heating or low-temperature radiators, reducing reliance on fossil fuels. These
+    systems are an effective solution for decarbonizing residential heating.
+  - The water tank stores the thermal energy collected by the heat pump, ensuring
+    a steady supply of hot water. It helps buffer heat production and smooth demand
+    spikes.
+  - It allows for demand-based usage and enhances system efficiency by reducing the
+    need for continuous heating cycles. Well-insulated tanks also prevent energy
+    loss over time.
+  - Radiators transfer heat from hot water to the indoor air, warming the room in
+    a controlled manner. They distribute heat silently and evenly across the space.
+  - When used with a heat pump, radiators provide gentle, consistent heating while
+    reducing energy consumption. Lower operating temperatures also extend the system's
+    lifespan.
+  - The bathtub represents a typical domestic hot water application, demonstrating
+    everyday comfort enabled by efficient heat pump systems. It shows how clean energy
+    supports daily routines.
+  - Hot water generated from renewable energy sources like air-to-water heat pumps
+    reduces carbon emissions and operational costs. It also improves energy independence
+    for households.
+  - For more information regarding the air-to-water system, you can press the new
+    button to inspect a 2D graphic scheme of how the system works.
 --- !u!1 &229620485
 GameObject:
   m_ObjectHideFlags: 0
@@ -354,8 +366,8 @@ RectTransform:
   m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
   m_AnchorMin: {x: 0, y: 1}
   m_AnchorMax: {x: 0, y: 1}
-  m_AnchoredPosition: {x: 800, y: -237.15668}
-  m_SizeDelta: {x: 503.7126, y: 306.8118}
+  m_AnchoredPosition: {x: 730.6603, y: -236.24097}
+  m_SizeDelta: {x: 438.3922, y: 304.9804}
   m_Pivot: {x: 0.5, y: 0.5}
 --- !u!1 &339795279
 GameObject:
@@ -827,7 +839,7 @@ RectTransform:
   m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
   m_AnchorMin: {x: 0, y: 1}
   m_AnchorMax: {x: 0, y: 1}
-  m_AnchoredPosition: {x: 941, y: -49}
+  m_AnchoredPosition: {x: 839, y: -49}
   m_SizeDelta: {x: 200.05469, y: 20}
   m_Pivot: {x: 0.5, y: 0.5}
 --- !u!114 &743752172
@@ -920,8 +932,8 @@ RectTransform:
   m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
   m_AnchorMin: {x: 0, y: 1}
   m_AnchorMax: {x: 0, y: 1}
-  m_AnchoredPosition: {x: 251.3314, y: -156.97919}
-  m_SizeDelta: {x: 485.6757, y: 274.0149}
+  m_AnchoredPosition: {x: 219.2, y: -152.49}
+  m_SizeDelta: {x: 423.4076, y: 273.4045}
   m_Pivot: {x: 0.5, y: 0.5}
 --- !u!114 &790095829
 MonoBehaviour:
@@ -943,7 +955,7 @@ MonoBehaviour:
   m_OnCullStateChanged:
     m_PersistentCalls:
       m_Calls: []
-  m_Sprite: {fileID: 21300000, guid: 176b61502d44d1a47963765edf693a63, type: 3}
+  m_Sprite: {fileID: 21300000, guid: 8de22f51c592f104ca0faba45315ad8a, type: 3}
   m_Type: 0
   m_PreserveAspect: 0
   m_FillCenter: 1
@@ -1529,7 +1541,7 @@ RectTransform:
   m_GameObject: {fileID: 1010581418}
   m_LocalRotation: {x: -0, y: -0, z: -0, w: 1}
   m_LocalPosition: {x: 0, y: 0, z: 0}
-  m_LocalScale: {x: 1, y: 1, z: 1}
+  m_LocalScale: {x: 0.90572, y: 0.90572, z: 0.90572}
   m_ConstrainProportionsScale: 0
   m_Children:
   - {fileID: 1664461551}
@@ -1538,7 +1550,7 @@ RectTransform:
   m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
   m_AnchorMin: {x: 0, y: 1}
   m_AnchorMax: {x: 0, y: 1}
-  m_AnchoredPosition: {x: 533.33, y: -475}
+  m_AnchoredPosition: {x: 478, y: -477.3}
   m_SizeDelta: {x: 1041.694, y: 144.3343}
   m_Pivot: {x: 0.5, y: 0.5}
 --- !u!114 &1010581420

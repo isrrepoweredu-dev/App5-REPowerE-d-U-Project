@@ -356,7 +356,7 @@ MonoBehaviour:
   winterToggle: {fileID: 1222882977}
   summerToggle: {fileID: 1801219973}
   thermostatToggle: {fileID: 1253696050}
-  typingSpeed: 0.05
+  typingSpeed: 1e-19
   dialogues:
   - First, look for flat surfaces on your room, and wait for green surfaces to load
     and show up on the screen. You can then tap in which surface you want to display
@@ -376,10 +376,10 @@ MonoBehaviour:
   - Now, you will be able to see the difference in consumption before and after installing
     a smart thermostat in the room. Press the thermostat button to see more.
   - "By connecting a smart thermostat to the heat pump, users can monitor and improve
-    the system\u2019s efficiency. The thermostat optimizes heating and cooling cycles,
-    reducing energy waste while maintaining comfort. It also adds convenience, allowing
-    remote control of the heat pump, even if the unit itself has no built-in smart
-    features."
+    the system\u2019s efficiency."
+  - The thermostat optimizes heating and cooling cycles, reducing energy waste while
+    maintaining comfort. It also adds convenience, allowing remote control of the
+    heat pump, even if the unit itself has no built-in smart features.
 --- !u!1 &260880064
 GameObject:
   m_ObjectHideFlags: 0
@@ -1322,7 +1322,7 @@ RectTransform:
   m_GameObject: {fileID: 835944960}
   m_LocalRotation: {x: 0, y: 0, z: 0, w: 1}
   m_LocalPosition: {x: 0, y: 0, z: 0}
-  m_LocalScale: {x: 1, y: 1, z: 1}
+  m_LocalScale: {x: 0.89604586, y: 0.89604586, z: 0.89604586}
   m_ConstrainProportionsScale: 0
   m_Children:
   - {fileID: 998899917}
@@ -1331,7 +1331,7 @@ RectTransform:
   m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
   m_AnchorMin: {x: 0, y: 1}
   m_AnchorMax: {x: 0, y: 1}
-  m_AnchoredPosition: {x: 533.33, y: -475}
+  m_AnchoredPosition: {x: 478, y: -477.54}
   m_SizeDelta: {x: 1041.694, y: 144.3343}
   m_Pivot: {x: 0.5, y: 0.5}
 --- !u!114 &835944963
@@ -2328,7 +2328,7 @@ RectTransform:
   m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
   m_AnchorMin: {x: 0, y: 1}
   m_AnchorMax: {x: 0, y: 1}
-  m_AnchoredPosition: {x: 941, y: -124}
+  m_AnchoredPosition: {x: 837, y: -124}
   m_SizeDelta: {x: 200.05469, y: 20}
   m_Pivot: {x: 0.5, y: 0.5}
 --- !u!114 &1222882979
@@ -3133,7 +3133,7 @@ RectTransform:
   m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
   m_AnchorMin: {x: 0, y: 1}
   m_AnchorMax: {x: 0, y: 1}
-  m_AnchoredPosition: {x: 941, y: -49}
+  m_AnchoredPosition: {x: 837.00006, y: -49}
   m_SizeDelta: {x: 200.05469, y: 20}
   m_Pivot: {x: 0.5, y: 0.5}
 --- !u!114 &1595377647
@@ -3512,7 +3512,7 @@ RectTransform:
   m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
   m_AnchorMin: {x: 0, y: 1}
   m_AnchorMax: {x: 0, y: 1}
-  m_AnchoredPosition: {x: 941, y: -199}
+  m_AnchoredPosition: {x: 837.00006, y: -199}
   m_SizeDelta: {x: 200.05469, y: 20}
   m_Pivot: {x: 0.5, y: 0.5}
 --- !u!114 &1801219975
