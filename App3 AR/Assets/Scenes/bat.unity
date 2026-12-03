@@ -389,11 +389,278 @@ MonoBehaviour:
   nextButton: {fileID: 1586012569}
   nextButtonText: {fileID: 1586012566}
   moreinfoToggle: {fileID: 1504776247}
+  housemanipulation: {fileID: 1150403233}
+  moreinfo: {fileID: 5180248}
+  backmenu: {fileID: 1612155961}
   sunboyDefaultMat: {fileID: 6323989636379105530, guid: 5c0e61b901c3f214dad165fc519aa96d, type: 3}
   eletricalpanelDefaultMat: {fileID: -2843736644770760227, guid: 60be8f87f86a5694a981217c4136b6bd, type: 3}
   batteryDefaultMat: {fileID: -1297869518082289475, guid: b171cac122ed1dc4d9f7ce23a308c796, type: 3}
   shaderHologram: {fileID: 2100000, guid: 990a06ffeda43734e864d545330e132e, type: 2}
   typingSpeed: 1e-14
+  dialogues_EN:
+  - First, look for flat surfaces on your room, and wait for green surfaces to load
+    and show up on the screen. You can then tap in which surface you want to display
+    the experience.
+  - You can move, rotate and scale the model using touch gestures. When you're satisfied,
+    tap the Model Manipulation toggle to disable movement and lock the system in
+    place. You can turn manipulation back on later to reposition the model.
+  - "This experience introduces battery energy storage solutions (BESS) for residential
+    environments, explaining the benefits of them along the way.\r"
+  - The 3D scene presents a house equipped with solar panels, a Tesla Powerwall,
+    an inverter, and an electrical panel. Users will explore how these technologies
+    interact to support energy independence and resilience.
+  - The Tesla Powerwall is a residential battery that stores excess energy generated
+    by solar panels or drawn from the grid. It allows homeowners to use stored electricity
+    during the night, outages, or periods of high energy cost.
+  - This technology enhances energy self-sufficiency, provides backup power, and
+    can help reduce energy bills by optimizing the timing of energy use.
+  - The inverter is responsible for converting direct current (DC) electricity from
+    the solar panels and battery into alternating current (AC), which powers household
+    appliances and systems. It ensures compatibility with standard residential electrical
+    infrastructure.
+  - A smart inverter ensures seamless energy conversion and may include features
+    like grid interaction, real-time system monitoring, and load optimization. It
+    can dynamically adjust the flow of energy depending on availability and demand.
+  - The electrical panel acts as the central hub for distributing electricity throughout
+    the house. It coordinates power from solar, battery, and grid sources, ensuring
+    that electricity is delivered efficiently to all circuits and devices.
+  - Modern panels enable smarter load balancing and can integrate with home energy
+    management systems. This improves efficiency, enhances safety, and allows better
+    control over energy use patterns.
+  - 'For a clearer understanding of how a residential battery storage system integrates
+    with solar generation and the electrical grid, please click on the new button
+    for a 2D Diagram.
+
+'
+  - It illustrates the interaction between photovoltaic panels, a hybrid inverter,
+    a battery bank, and the public grid working together to supply power to a residential
+    load. This enables efficient energy management, enhances self-consumption, and
+    provides backup power during grid outages.
+  - The hybrid inverter plays a central role, directing energy flow based on real-time
+    conditions. It prioritizes the use of solar energy when available, stores surplus
+    energy in the battery bank, and coordinates with the grid through a bidirectional
+    meter to balance supply and demand.
+  - Such systems contribute significantly to energy efficiency and grid stability
+    in modern residential settings. They represent a step toward decentralized, intelligent,
+    and sustainable energy use.
+  dialogues_PT:
+  - "Primeiro, procura por superf\xEDcies planas no teu quarto e aguarda que superf\xEDcies
+    verdes carreguem e apare\xE7am no ecr\xE3. Depois, podes tocar numa dessas superf\xEDcies
+    onde queres apresentar a experi\xEAncia."
+  - "Podes mover, rodar e redimensionar o modelo utilizando a tua m\xE3o. Quando
+    estiveres satisfeito, toca no bot\xE3o \u201CManipula\xE7\xE3o do Modelo\u201D
+    para desativar o movimento e fixar o sistema no lugar. Podes reativar a manipula\xE7\xE3o
+    mais tarde para reposicionar o modelo."
+  - "Esta experi\xEAncia apresenta solu\xE7\xF5es de armazenamento de energia em
+    bateria (BESS) para ambientes residenciais, explicando os seus benef\xEDcios
+    ao longo do percurso."
+  - "A cena 3D apresenta uma casa equipada com pain\xE9is solares, uma Tesla Powerwall,
+    um inversor e um quadro el\xE9trico. Os utilizadores ir\xE3o explorar como estas
+    tecnologias interagem para promover a independ\xEAncia energ\xE9tica e a resili\xEAncia."
+  - "A Tesla Powerwall \xE9 uma bateria residencial que armazena o excedente de energia
+    gerado pelos pain\xE9is solares ou proveniente da rede el\xE9trica. Permite aos
+    propriet\xE1rios utilizar a eletricidade armazenada durante a noite, em falhas
+    de fornecimento ou em per\xEDodos de elevado custo energ\xE9tico."
+  - "Esta tecnologia aumenta a autossufici\xEAncia energ\xE9tica, fornece energia
+    de reserva e pode ajudar a reduzir as faturas de eletricidade ao otimizar os
+    hor\xE1rios de consumo de energia."
+  - "O inversor \xE9 respons\xE1vel por converter a eletricidade em corrente cont\xEDnua
+    (DC) proveniente dos pain\xE9is solares e da bateria em corrente alternada (AC),
+    que alimenta os eletrodom\xE9sticos e sistemas da casa. Garante a compatibilidade
+    com a infraestrutura el\xE9trica residencial padr\xE3o."
+  - "Um inversor inteligente garante uma convers\xE3o de energia sem interrup\xE7\xF5es
+    e pode incluir funcionalidades como intera\xE7\xE3o com a rede, monitoriza\xE7\xE3o
+    do sistema em tempo real e otimiza\xE7\xE3o das cargas. \xC9 capaz de ajustar
+    dinamicamente o fluxo de energia consoante a disponibilidade e a procura."
+  - "O quadro el\xE9trico funciona como o centro de distribui\xE7\xE3o de eletricidade
+    em toda a casa. Coordena a energia proveniente dos pain\xE9is solares, da bateria
+    e da rede el\xE9trica, assegurando uma distribui\xE7\xE3o eficiente da eletricidade
+    por todos os circuitos e dispositivos."
+  - "Os quadros el\xE9tricos modernos permitem uma gest\xE3o mais inteligente das
+    cargas e podem ser integrados com sistemas de gest\xE3o de energia dom\xE9stica.
+    Isto melhora a efici\xEAncia, aumenta a seguran\xE7a e permite um controlo mais
+    preciso sobre os padr\xF5es de consumo energ\xE9tico."
+  - "Para uma compreens\xE3o mais clara de como um sistema de armazenamento de energia
+    residencial se integra com a gera\xE7\xE3o solar e a rede el\xE9trica, clica
+    no novo bot\xE3o para visualizar um Diagrama 2D."
+  - "O diagrama ilustra a intera\xE7\xE3o entre os pain\xE9is fotovoltaicos, um inversor
+    h\xEDbrido, um banco de baterias e a rede p\xFAblica, todos a trabalhar em conjunto
+    para fornecer energia a uma carga residencial. Esta integra\xE7\xE3o permite
+    uma gest\xE3o eficiente da energia, aumenta a autoconsumo e fornece energia de
+    reserva em caso de falhas na rede."
+  - "O inversor h\xEDbrido desempenha um papel central, gerindo o fluxo de energia
+    com base nas condi\xE7\xF5es em tempo real. D\xE1 prioridade \xE0 utiliza\xE7\xE3o
+    da energia solar quando dispon\xEDvel, armazena o excedente no banco de baterias
+    e coordena-se com a rede atrav\xE9s de um contador bidirecional para equilibrar
+    a oferta e a procura."
+  - "Estes sistemas contribuem significativamente para a efici\xEAncia energ\xE9tica
+    e a estabilidade da rede em contextos residenciais modernos. Representam um avan\xE7o
+    rumo a um uso de energia descentralizado, inteligente e sustent\xE1vel."
+  dialogues_ES:
+  - "Primero, busca superficies planas en tu habitaci\xF3n y espera a que las superficies
+    de color verde se carguen y aparezcan en la pantalla. A continuaci\xF3n, puedes
+    tocar la superficie en la que deseas mostrar la experiencia."
+  - "Puede mover, girar y escalar el modelo utilizando gestos t\xE1ctiles. Cuando
+    est\xE9 satisfecho, pulse el bot\xF3n de manipulaci\xF3n del modelo para desactivar
+    el movimiento y bloquear el sistema en su posici\xF3n. Puede volver a activar
+    la manipulaci\xF3n m\xE1s tarde para cambiar la posici\xF3n del modelo."
+  - "Esta experiencia presenta soluciones de almacenamiento de energ\xEDa en bater\xEDas
+    (BESS) para entornos residenciales, explicando sus ventajas a lo largo del proceso."
+  - "La escena en 3D muestra una casa equipada con paneles solares, un Tesla Powerwall,
+    un inversor y un cuadro el\xE9ctrico. Los usuarios explorar\xE1n c\xF3mo interact\xFAan
+    estas tecnolog\xEDas para favorecer la independencia energ\xE9tica y la resiliencia."
+  - "La Tesla Powerwall es una bater\xEDa residencial que almacena el exceso de energ\xEDa
+    generada por paneles solares o extra\xEDda de la red el\xE9ctrica. Permite a
+    los propietarios utilizar la electricidad almacenada durante la noche, en caso
+    de cortes de suministro o en per\xEDodos de alto coste energ\xE9tico."
+  - "Esta tecnolog\xEDa mejora la autosuficiencia energ\xE9tica, proporciona energ\xEDa
+    de reserva y puede ayudar a reducir las facturas de energ\xEDa al optimizar el
+    momento de uso de la energ\xEDa."
+  - "El inversor se encarga de convertir la electricidad de corriente continua (CC)
+    procedente de los paneles solares y la bater\xEDa en corriente alterna (CA),
+    que alimenta los electrodom\xE9sticos y sistemas del hogar. Garantiza la compatibilidad
+    con la infraestructura el\xE9ctrica residencial est\xE1ndar."
+  - "Un inversor inteligente garantiza una conversi\xF3n de energ\xEDa fluida y puede
+    incluir funciones como interacci\xF3n con la red, supervisi\xF3n del sistema
+    en tiempo real y optimizaci\xF3n de la carga. Puede ajustar din\xE1micamente
+    el flujo de energ\xEDa en funci\xF3n de la disponibilidad y la demanda."
+  - "El panel el\xE9ctrico act\xFAa como centro neur\xE1lgico para distribuir la
+    electricidad por toda la casa. Coordina la energ\xEDa procedente de fuentes solares,
+    bater\xEDas y la red el\xE9ctrica, garantizando que la electricidad se distribuya
+    de manera eficiente a todos los circuitos y dispositivos."
+  - "Los paneles modernos permiten un equilibrio de carga m\xE1s inteligente y pueden
+    integrarse con los sistemas de gesti\xF3n energ\xE9tica dom\xE9sticos. Esto mejora
+    la eficiencia, aumenta la seguridad y permite un mejor control sobre los patrones
+    de consumo energ\xE9tico."
+  - "Para comprender mejor c\xF3mo se integra un sistema de almacenamiento de energ\xEDa
+    con bater\xEDas residenciales con la generaci\xF3n solar y la red el\xE9ctrica,
+    haga clic en el nuevo bot\xF3n para ver un diagrama en 2D."
+  - "Ilustra la interacci\xF3n entre los paneles fotovoltaicos, un inversor h\xEDbrido,
+    un banco de bater\xEDas y la red p\xFAblica, que trabajan conjuntamente para
+    suministrar energ\xEDa a una carga residencial. Esto permite una gesti\xF3n eficiente
+    de la energ\xEDa, mejora el autoconsumo y proporciona energ\xEDa de reserva durante
+    los cortes de suministro."
+  - "El inversor h\xEDbrido desempe\xF1a un papel fundamental, ya que dirige el flujo
+    de energ\xEDa en funci\xF3n de las condiciones en tiempo real. Da prioridad al
+    uso de la energ\xEDa solar cuando est\xE1 disponible, almacena el excedente de
+    energ\xEDa en el banco de bater\xEDas y se coordina con la red a trav\xE9s de
+    un contador bidireccional para equilibrar la oferta y la demanda."
+  - "Estos sistemas contribuyen significativamente a la eficiencia energ\xE9tica
+    y a la estabilidad de la red en entornos residenciales modernos. Representan
+    un paso hacia un uso descentralizado, inteligente y sostenible de la energ\xEDa."
+  dialogues_DE:
+  - "Suchen Sie zun\xE4chst nach ebenen Fl\xE4chen in Ihrem Raum. Warten Sie, bis
+    gr\xFCne Fl\xE4chen geladen werden und auf dem Bildschirm erscheinen. Tippen
+    Sie anschlie\xDFend auf die Fl\xE4che, auf der das AR-Modell angezeigt werden
+    soll."
+  - "Sie k\xF6nnen das Modell mit Touch-Gesten bewegen, drehen und skalieren. Wenn
+    Sie zufrieden sind, tippen Sie auf den Umschalter f\xFCr die Modellmanipulation,
+    um die Bewegung zu deaktivieren und das System zu fixieren. Sie k\xF6nnen die
+    Manipulation sp\xE4ter wieder aktivieren, um das Modell neu zu positionieren."
+  - "Diese AR-Modell f\xFChrt Batteriespeicherl\xF6sungen (BESS) f\xFCr Wohnunumgebungen
+    ein und erl\xE4utert dabei Ihre Vorteile."
+  - "Die Szene zeigt ein Haus, das mit Solarmodulen, einer Tesla Powerwall, einem
+    Wechselrichter und einem elektrischen Verteiler ausgestattet ist. Die Nutzerinnen
+    und Nutzer erfahren Schritt f\xFCr Schritt, wie diese Komponenten zusammenwirken,
+    um eine unabh\xE4ngige und robuste Energieversorgung zu erm\xF6glichen."
+  - "Die Tesla Powerwall ist ein Heimspeicher, der \xFCbersch\xFCssige Energie aufnimmt
+    \u2013 entweder eigenen Solarstrom oder aus dem \xF6ffentlichen Stromnetz. So
+    steht den Bewohnerinnen und Bewohnern gespeicherter Strom zur Verf\xFCgung, etwa
+    in der Nacht, bei Stromausf\xE4llen oder zu Zeiten hoher Strompreise."
+  - "Diese Technologie erh\xF6ht die energetische Selbstversorgung, stellt eine zuverl\xE4ssige
+    Notstromquelle bereit und kann durch eine geschickte Steuerung des Energieeinsatzes
+    dazu beitragen, die Stromkosten zu senken."
+  - "Der Wechselrichter wandelt den von Solarmodulen und Batteriespeicher erzeugten
+    Gleichstrom (DC) in Wechselstrom (AC) um, der f\xFCr Haushaltsger\xE4te und Haustechnik
+    ben\xF6tigt wird. Dadurch wird sichergestellt, dass die erzeugte Energie mit
+    der \xFCblichen elektrischen Infrastruktur eines Wohnhauses kompatibel ist."
+  - "Ein intelligenter Wechselrichter sorgt f\xFCr eine nahtlose Umwandlung der Energie
+    und bietet h\xE4ufig zus\xE4tzliche Funktionen wie die Kommunikation mit dem
+    Stromnetz, die \xDCberwachung des Systems in Echtzeit und die Optimierung der
+    Lastverteilung. Er kann den Energiefluss flexibel anpassen \u2013 je nachdem,
+    wie viel Strom verf\xFCgbar ist und wie hoch der aktuelle Bedarf ausf\xE4llt."
+  - "Der elektrische Verteilerkasten fungiert als zentrales Verbindungselement f\xFCr
+    die Stromverteilung im gesamten Haus. Er verteilt die Energiefl\xFCsse aus Solaranlage,
+    Batteriespeicher und \xF6ffentlichem Netz und stellt sicher, dass alle Stromkreise
+    und Ger\xE4te zuverl\xE4ssig und effizient versorgt werden.\r\n"
+  - "Moderne Verteilerk\xE4sten erm\xF6glichen eine intelligentere Lastverteilung
+    und lassen sich nahtlos in Home-Energy-Management-Systeme einbinden. Dadurch
+    steigt die Effizienz, die Sicherheit wird erh\xF6ht und die Nutzungsmuster des
+    Stromverbrauchs lassen sich deutlich pr\xE4ziser steuern."
+  - "F\xFCr ein besseres Verst\xE4ndnis, wie ein privates Batteriespeichersystem
+    mit der Solarstromerzeugung und dem Stromnetz zusammenarbeitet, klicken Sie bitte
+    auf die neue Schaltfl\xE4che f\xFCr ein 2D-Diagramm."
+  - "Es zeigt die Interaktion zwischen Solarmodulen, einem Hybrid-Wechselrichter,
+    einem Batteriespeicher und dem \xF6ffentlichen Stromnetz, die gemeinsam die Stromversorgung
+    eines Haushalts sicherstellen. Dies erm\xF6glicht ein effizientes Energiemanagement,
+    steigert den Eigenverbrauch und bietet Backup-Strom bei Netzausf\xE4llen."
+  - "Der Hybrid-Wechselrichter spielt eine zentrale Rolle, indem er den Energiefluss
+    in Echtzeit steuert. Er priorisiert die Nutzung von Solarenergie, wenn diese
+    verf\xFCgbar ist, speichert \xFCbersch\xFCssige Energie im Batteriespeicher und
+    gleicht \xFCber einen bidirektionalen Z\xE4hler Angebot und Nachfrage in Zusammenarbeit
+    mit dem Stromnetz aus."
+  - "Solche Systeme tragen erheblich zur Energieeffizienz und Netzstabilit\xE4t in
+    modernen Wohngeb\xE4uden bei. Sie sind ein Schritt hin zu dezentraler, intelligenter
+    und nachhaltiger Energieversorgung."
+  dialogues_SK:
+  - "Najsk\xF4r vyh\u013Eadajte rovn\xE9 povrchy v miestnosti a po\u010Dkajte, k\xFDm
+    sa na obrazovke na\u010D\xEDtaj\xFA a zobrazia zelen\xE9 plochy. Potom dotykom
+    ozna\u010Dte povrch, na ktorom chcete zobrazi\u0165 realitu."
+  - "Model m\xF4\u017Eete pres\xFAva\u0165, ot\xE1\u010Da\u0165 a \u0161k\xE1lova\u0165
+    pomocou dotykov\xFDch gest. Po dokon\u010Den\xED \xFAprav, kliknite na prep\xEDna\u010D
+    \u201CManipul\xE1cia s modelom\u201D, \u010D\xEDm deaktivujete pohyb a uzamknete
+    syst\xE9m na mieste. Manipul\xE1ciu m\xF4\u017Eete nesk\xF4r op\xE4\u0165 zapn\xFA\u0165
+    na pres\xFAvanie modelu."
+  - "Tento z\xE1\u017Eitok v roz\u0161\xEDrenej realite predstavuje rie\u0161enia
+    syst\xE9mu bat\xE9riov\xE9ho \xFAlo\u017Eiska energie pre rodinn\xE9 domy a postupne
+    vysvet\u013Euje ich v\xFDhody."
+  - "3D sc\xE9na predstavuje dom s in\u0161talovan\xFDmi sol\xE1rnymi panelmi Tesla
+    Powerwall, meni\u010D a elektrick\xFD rozv\xE1dza\u010D. \xDA\u010Dastn\xEDci
+    presk\xFAmaj\xFA, ako tieto technol\xF3gie spolupracuj\xFA na dosiahnut\xED energetickej
+    nez\xE1vislosti a odolnosti."
+  - "Tesla Powerwall je bat\xE9riov\xE9 \xFAlo\u017Eisko pre dom\xE1cnosti, ktor\xE9
+    dok\xE1\u017Ee uklada\u0165 prebyto\u010Dn\xFA energiu vyroben\xFA sol\xE1rnymi
+    panelmi alebo na\u010Derpan\xFA zo siete. Umo\u017E\u0148uje majite\u013Eom domov
+    vyu\u017E\xEDva\u0165 ulo\u017Een\xFA elektrinu po\u010Das noci alebo v\xFDpadkov
+    elektriny, pr\xEDpadne ju vyu\u017Ei\u0165 po\u010Das p\xE1sma s vysokou tarifou."
+  - "T\xE1to technol\xF3gia zvy\u0161uje energetick\xFA sebesta\u010Dnos\u0165, poskytuje
+    z\xE1lo\u017En\xFD zdroj energie a m\xF4\u017Ee prispieva\u0165 k zni\u017Eovaniu
+    n\xE1kladov na energie optimaliz\xE1ciou cez na\u010Dasovanie spotreby."
+  - "Meni\u010D (invertor) je zodpovedn\xFD za premenu jednosmern\xE9ho pr\xFAdu
+    (DC) zo sol\xE1rnych panelov a bat\xE9rie na striedav\xFD pr\xFAd (AC), ktor\xFD
+    nap\xE1ja dom\xE1ce spotrebi\u010De a syst\xE9my. Zabezpe\u010Duje potrebn\xFA
+    kompatibilitu so \u0161tandardnou elektrickou infra\u0161trukt\xFArou v dom\xE1cnostiach."
+  - "Smart invertor zabezpe\u010Duje plynul\xFA premenu elektrickej energie a m\xF4\u017Ee
+    by\u0165 vybaven\xFD pokro\u010Dil\xFDmi funkciami, ako je interakcia s elektrickou
+    sie\u0165ou, monitorovanie syst\xE9mu v re\xE1lnom \u010Dase a optimaliz\xE1cia
+    za\u0165a\u017Eenia. Umo\u017E\u0148uje dynamick\xE9 prisp\xF4sobovanie toku
+    energie pod\u013Ea aktu\xE1lnej dostupnosti zdrojov a po\u017Eiadaviek na spotrebu. "
+  - "Elektrick\xFD rozv\xE1dza\u010D funguje ako centr\xE1lne zariadenie pre rozvod
+    elektriny po celom dome. Koordinuje vyu\u017Eitie energie zo sol\xE1rnych, bat\xE9riov\xFDch
+    a sie\u0165ov\xFDch zdrojov a zabezpe\u010Duje, aby bola elektrina efekt\xEDvne
+    dod\xE1van\xE1 do v\u0161etk\xFDch obvodov a zariaden\xED."
+  - "Modern\xE9 rozv\xE1dza\u010De umo\u017E\u0148uj\xFA inteligentnej\u0161ie vyrovn\xE1vanie
+    za\u0165a\u017Eenia a m\xF4\u017Eu by\u0165 integrovan\xE9 do syst\xE9mov energetick\xE9ho
+    mana\u017Ementu v dom\xE1cnosti. To zlep\u0161uje efekt\xEDvnos\u0165, zvy\u0161uje
+    bezpe\u010Dnos\u0165 a umo\u017E\u0148uje lep\u0161iu kontrolu nad profilmi spotreby
+    energie."
+  - "Pre lep\u0161ie pochopenie sp\xF4sobu, ako sa bat\xE9riov\xFD \xFAlo\u017En\xFD
+    syst\xE9m v dom\xE1cnosti prep\xE1ja s v\xFDrobou sol\xE1rnej energie a elektrickou
+    sie\u0165ou, kliknite na nov\xE9 tla\u010Didlo pre zobrazenie 2D diagramu."
+  - "Diagram zobrazuje interakciu medzi fotovoltick\xFDmi panelmi, hybridn\xFDm meni\u010Dom,
+    bat\xE9riov\xFDm \xFAlo\u017Eiskom a verejnou sie\u0165ou, ktor\xE9 spolupracuj\xFA
+    pri dod\xE1van\xED energie do dom\xE1cnosti. To umo\u017E\u0148uje dosiahnu\u0165
+    efekt\xEDvne riadenie energie, zv\xFD\u0161i\u0165 spotrebu z vlastn\xFDch zdrojov
+    a disponova\u0165 z\xE1lo\u017En\xFDm zdrojom po\u010Das v\xFDpadkov v sieti."
+  - "Hybridn\xFD meni\u010D pln\xED d\xF4le\u017Eit\xFA \xFAlohu pri riaden\xED toku
+    energie na z\xE1klade podmienok v re\xE1lnom \u010Dase. Uprednost\u0148uje vyu\u017E\xEDvanie
+    sol\xE1rnej energie, ak je k dispoz\xEDcii, uklad\xE1 prebyto\u010Dn\xFA energiu
+    do bat\xE9rie a koordinuje sa so sie\u0165ou prostredn\xEDctvom obojsmern\xE9ho
+    mera\u010Da pre vyrovn\xE1vanie ponuky s dopytom."
+  - "Tak\xE9to syst\xE9my v\xFDznamne prispievaj\xFA k energetickej efekt\xEDvnosti
+    a stabilite siete v modern\xFDch dom\xE1cnostiach. Predstavuj\xFA krok smerom
+    k decentralizovan\xE9mu, inteligentn\xE9mu a udr\u017Eate\u013En\xE9mu vyu\u017E\xEDvaniu
+    energie."
   dialogues:
   - First, look for flat surfaces on your room, and wait for green surfaces to load
     and show up on the screen. You can then tap in which surface you want to display
@@ -515,6 +782,221 @@ CanvasRenderer:
   m_PrefabAsset: {fileID: 0}
   m_GameObject: {fileID: 242128544}
   m_CullTransparentMesh: 1
+--- !u!1 &287146694
+GameObject:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  serializedVersion: 6
+  m_Component:
+  - component: {fileID: 287146695}
+  - component: {fileID: 287146698}
+  - component: {fileID: 287146697}
+  - component: {fileID: 287146696}
+  m_Layer: 5
+  m_Name: Narrator Button
+  m_TagString: Untagged
+  m_Icon: {fileID: 0}
+  m_NavMeshLayer: 0
+  m_StaticEditorFlags: 0
+  m_IsActive: 1
+--- !u!224 &287146695
+RectTransform:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 287146694}
+  m_LocalRotation: {x: -0, y: -0, z: -0, w: 1}
+  m_LocalPosition: {x: 0, y: 0, z: 0}
+  m_LocalScale: {x: 1.0514855, y: 2.1642768, z: 1.0514855}
+  m_ConstrainProportionsScale: 0
+  m_Children:
+  - {fileID: 822050990}
+  - {fileID: 1822993217}
+  - {fileID: 2008735540}
+  m_Father: {fileID: 1242831002}
+  m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
+  m_AnchorMin: {x: 0, y: 1}
+  m_AnchorMax: {x: 0, y: 1}
+  m_AnchoredPosition: {x: 166, y: -111.999756}
+  m_SizeDelta: {x: 256.5465, y: 20}
+  m_Pivot: {x: 0.5, y: 0.5}
+--- !u!82 &287146696
+AudioSource:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 287146694}
+  m_Enabled: 1
+  serializedVersion: 4
+  OutputAudioMixerGroup: {fileID: 0}
+  m_audioClip: {fileID: 0}
+  m_PlayOnAwake: 1
+  m_Volume: 1
+  m_Pitch: 1
+  Loop: 0
+  Mute: 0
+  Spatialize: 0
+  SpatializePostEffects: 0
+  Priority: 128
+  DopplerLevel: 1
+  MinDistance: 1
+  MaxDistance: 500
+  Pan2D: 0
+  rolloffMode: 0
+  BypassEffects: 0
+  BypassListenerEffects: 0
+  BypassReverbZones: 0
+  rolloffCustomCurve:
+    serializedVersion: 2
+    m_Curve:
+    - serializedVersion: 3
+      time: 0
+      value: 1
+      inSlope: 0
+      outSlope: 0
+      tangentMode: 0
+      weightedMode: 0
+      inWeight: 0.33333334
+      outWeight: 0.33333334
+    - serializedVersion: 3
+      time: 1
+      value: 0
+      inSlope: 0
+      outSlope: 0
+      tangentMode: 0
+      weightedMode: 0
+      inWeight: 0.33333334
+      outWeight: 0.33333334
+    m_PreInfinity: 2
+    m_PostInfinity: 2
+    m_RotationOrder: 4
+  panLevelCustomCurve:
+    serializedVersion: 2
+    m_Curve:
+    - serializedVersion: 3
+      time: 0
+      value: 0
+      inSlope: 0
+      outSlope: 0
+      tangentMode: 0
+      weightedMode: 0
+      inWeight: 0.33333334
+      outWeight: 0.33333334
+    m_PreInfinity: 2
+    m_PostInfinity: 2
+    m_RotationOrder: 4
+  spreadCustomCurve:
+    serializedVersion: 2
+    m_Curve:
+    - serializedVersion: 3
+      time: 0
+      value: 0
+      inSlope: 0
+      outSlope: 0
+      tangentMode: 0
+      weightedMode: 0
+      inWeight: 0.33333334
+      outWeight: 0.33333334
+    m_PreInfinity: 2
+    m_PostInfinity: 2
+    m_RotationOrder: 4
+  reverbZoneMixCustomCurve:
+    serializedVersion: 2
+    m_Curve:
+    - serializedVersion: 3
+      time: 0
+      value: 1
+      inSlope: 0
+      outSlope: 0
+      tangentMode: 0
+      weightedMode: 0
+      inWeight: 0.33333334
+      outWeight: 0.33333334
+    m_PreInfinity: 2
+    m_PostInfinity: 2
+    m_RotationOrder: 4
+--- !u!114 &287146697
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 287146694}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 0313c430b5bcf1c4ba4b5265d7488715, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: 
+  audioEN: {fileID: 8300000, guid: f11db359eb0e461409dadc96057c9f9d, type: 3}
+  audioPT: {fileID: 8300000, guid: 09a5e83af782449428291952da96502f, type: 3}
+  audioES: {fileID: 8300000, guid: 437f0a57240cd254da7e7a4b9bc9ca5c, type: 3}
+  audioDE: {fileID: 8300000, guid: 6e6a54e09a0525949b711515f3d0b812, type: 3}
+  audioSK: {fileID: 8300000, guid: 031ce1805d898d34ab26bf0198b731e8, type: 3}
+  narratorButtonText: {fileID: 2008735541}
+--- !u!114 &287146698
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 287146694}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 9085046f02f69544eb97fd06b6048fe2, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: 
+  m_Navigation:
+    m_Mode: 3
+    m_WrapAround: 0
+    m_SelectOnUp: {fileID: 0}
+    m_SelectOnDown: {fileID: 0}
+    m_SelectOnLeft: {fileID: 0}
+    m_SelectOnRight: {fileID: 0}
+  m_Transition: 0
+  m_Colors:
+    m_NormalColor: {r: 1, g: 0.9104482, b: 0, a: 1}
+    m_HighlightedColor: {r: 0, g: 0.15657902, b: 1, a: 1}
+    m_PressedColor: {r: 1, g: 0, b: 0.78853893, a: 1}
+    m_SelectedColor: {r: 0, g: 1, b: 0.116413355, a: 1}
+    m_DisabledColor: {r: 1, g: 0, b: 0.0034427643, a: 0.5019608}
+    m_ColorMultiplier: 1
+    m_FadeDuration: 0.1
+  m_SpriteState:
+    m_HighlightedSprite: {fileID: 0}
+    m_PressedSprite: {fileID: 0}
+    m_SelectedSprite: {fileID: 0}
+    m_DisabledSprite: {fileID: 21300000, guid: f646b49cb6094e645b3e11db36b4707a, type: 3}
+  m_AnimationTriggers:
+    m_NormalTrigger: Normal
+    m_HighlightedTrigger: Highlighted
+    m_PressedTrigger: Pressed
+    m_SelectedTrigger: Selected
+    m_DisabledTrigger: Disabled
+  m_Interactable: 1
+  m_TargetGraphic: {fileID: 1822993218}
+  toggleTransition: 1
+  graphic: {fileID: 1610229169}
+  m_Group: {fileID: 0}
+  onValueChanged:
+    m_PersistentCalls:
+      m_Calls:
+      - m_Target: {fileID: 287146697}
+        m_TargetAssemblyTypeName: NarratorAudio, Assembly-CSharp
+        m_MethodName: ToggleNarration
+        m_Mode: 1
+        m_Arguments:
+          m_ObjectArgument: {fileID: 0}
+          m_ObjectArgumentAssemblyTypeName: UnityEngine.Object, UnityEngine
+          m_IntArgument: 0
+          m_FloatArgument: 0
+          m_StringArgument: 
+          m_BoolArgument: 0
+        m_CallState: 2
+  m_IsOn: 1
 --- !u!1 &313147218
 GameObject:
   m_ObjectHideFlags: 0
@@ -1026,16 +1508,16 @@ RectTransform:
   m_GameObject: {fileID: 700627648}
   m_LocalRotation: {x: -0, y: -0, z: -0, w: 1}
   m_LocalPosition: {x: 0, y: 0, z: 0}
-  m_LocalScale: {x: 0.9044885, y: 0.9044885, z: 0.9044885}
+  m_LocalScale: {x: 0.803222, y: 0.803222, z: 0.803222}
   m_ConstrainProportionsScale: 0
   m_Children:
   - {fileID: 1310521486}
   - {fileID: 1586012568}
   m_Father: {fileID: 1242831002}
   m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
-  m_AnchorMin: {x: 0, y: 1}
-  m_AnchorMax: {x: 0, y: 1}
-  m_AnchoredPosition: {x: 481, y: -477.33}
+  m_AnchorMin: {x: 0.5, y: 1}
+  m_AnchorMax: {x: 0.5, y: 1}
+  m_AnchoredPosition: {x: 1, y: -479.81}
   m_SizeDelta: {x: 1041.694, y: 144.3343}
   m_Pivot: {x: 0.5, y: 0.5}
 --- !u!114 &700627650
@@ -1523,6 +2005,81 @@ MonoBehaviour:
     m_MipBias: 0
     m_VarianceClampScale: 0.9
     m_ContrastAdaptiveSharpening: 0
+--- !u!1 &822050989
+GameObject:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  serializedVersion: 6
+  m_Component:
+  - component: {fileID: 822050990}
+  - component: {fileID: 822050992}
+  - component: {fileID: 822050991}
+  m_Layer: 5
+  m_Name: Panel
+  m_TagString: Untagged
+  m_Icon: {fileID: 0}
+  m_NavMeshLayer: 0
+  m_StaticEditorFlags: 0
+  m_IsActive: 1
+--- !u!224 &822050990
+RectTransform:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 822050989}
+  m_LocalRotation: {x: 0, y: 0, z: 0, w: 1}
+  m_LocalPosition: {x: 0, y: 0, z: 0}
+  m_LocalScale: {x: 1, y: 1, z: 1}
+  m_ConstrainProportionsScale: 0
+  m_Children: []
+  m_Father: {fileID: 287146695}
+  m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
+  m_AnchorMin: {x: 0, y: 1}
+  m_AnchorMax: {x: 0, y: 1}
+  m_AnchoredPosition: {x: 128.66782, y: -9.999998}
+  m_SizeDelta: {x: 266.0603, y: 28.0536}
+  m_Pivot: {x: 0.5, y: 0.5}
+--- !u!114 &822050991
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 822050989}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: fe87c0e1cc204ed48ad3b37840f39efc, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: 
+  m_Material: {fileID: 0}
+  m_Color: {r: 1, g: 1, b: 1, a: 0.6039216}
+  m_RaycastTarget: 1
+  m_RaycastPadding: {x: 0, y: 0, z: 0, w: 0}
+  m_Maskable: 1
+  m_OnCullStateChanged:
+    m_PersistentCalls:
+      m_Calls: []
+  m_Sprite: {fileID: 21300000, guid: 538d74e6d602e9d4a953ae8fcd839da5, type: 3}
+  m_Type: 0
+  m_PreserveAspect: 0
+  m_FillCenter: 1
+  m_FillMethod: 4
+  m_FillAmount: 1
+  m_FillClockwise: 1
+  m_FillOrigin: 0
+  m_UseSpriteMesh: 0
+  m_PixelsPerUnitMultiplier: 1
+--- !u!222 &822050992
+CanvasRenderer:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 822050989}
+  m_CullTransparentMesh: 1
 --- !u!1 &853242155
 GameObject:
   m_ObjectHideFlags: 0
@@ -1801,7 +2358,7 @@ RectTransform:
   m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
   m_AnchorMin: {x: 0, y: 1}
   m_AnchorMax: {x: 0, y: 1}
-  m_AnchoredPosition: {x: 837, y: -49}
+  m_AnchoredPosition: {x: 732, y: -49}
   m_SizeDelta: {x: 200.05469, y: 20}
   m_Pivot: {x: 0.5, y: 0.5}
 --- !u!114 &1082858708
@@ -1953,8 +2510,8 @@ MonoBehaviour:
   m_faceColor:
     serializedVersion: 2
     rgba: 4294967295
-  m_fontSize: 13.6
-  m_fontSizeBase: 13.6
+  m_fontSize: 10
+  m_fontSizeBase: 10
   m_fontWeight: 400
   m_enableAutoSizing: 0
   m_fontSizeMin: 18
@@ -2075,6 +2632,7 @@ RectTransform:
   - {fileID: 700627649}
   - {fileID: 1504776248}
   - {fileID: 1582484557}
+  - {fileID: 287146695}
   m_Father: {fileID: 0}
   m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
   m_AnchorMin: {x: 0, y: 0}
@@ -2210,7 +2768,7 @@ MonoBehaviour:
   m_OnCullStateChanged:
     m_PersistentCalls:
       m_Calls: []
-  m_text: New Text
+  m_text: New text
   m_isRightToLeft: 0
   m_fontAsset: {fileID: 11400000, guid: 8f586378b4e144a9851e7b34d9b748ee, type: 2}
   m_sharedMaterial: {fileID: 2180264, guid: 8f586378b4e144a9851e7b34d9b748ee, type: 2}
@@ -2238,8 +2796,8 @@ MonoBehaviour:
   m_faceColor:
     serializedVersion: 2
     rgba: 4294967295
-  m_fontSize: 30
-  m_fontSizeBase: 30
+  m_fontSize: 22
+  m_fontSizeBase: 22
   m_fontWeight: 400
   m_enableAutoSizing: 0
   m_fontSizeMin: 18
@@ -2527,7 +3085,7 @@ RectTransform:
   m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
   m_AnchorMin: {x: 0, y: 1}
   m_AnchorMax: {x: 0, y: 1}
-  m_AnchoredPosition: {x: 730.6603, y: -236.241}
+  m_AnchoredPosition: {x: 624, y: -236.241}
   m_SizeDelta: {x: 438.3922, y: 304.9804}
   m_Pivot: {x: 0.5, y: 0.5}
 --- !u!1 &1586012565
@@ -2710,6 +3268,81 @@ MonoBehaviour:
   m_OnClick:
     m_PersistentCalls:
       m_Calls: []
+--- !u!1 &1610229167
+GameObject:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  serializedVersion: 6
+  m_Component:
+  - component: {fileID: 1610229168}
+  - component: {fileID: 1610229170}
+  - component: {fileID: 1610229169}
+  m_Layer: 5
+  m_Name: Checkmark
+  m_TagString: Untagged
+  m_Icon: {fileID: 0}
+  m_NavMeshLayer: 0
+  m_StaticEditorFlags: 0
+  m_IsActive: 1
+--- !u!224 &1610229168
+RectTransform:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 1610229167}
+  m_LocalRotation: {x: -0, y: -0, z: -0, w: 1}
+  m_LocalPosition: {x: 0, y: 0, z: 0}
+  m_LocalScale: {x: 1, y: 1, z: 1}
+  m_ConstrainProportionsScale: 0
+  m_Children: []
+  m_Father: {fileID: 1822993217}
+  m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
+  m_AnchorMin: {x: 0.5, y: 0.5}
+  m_AnchorMax: {x: 0.5, y: 0.5}
+  m_AnchoredPosition: {x: 0, y: 0}
+  m_SizeDelta: {x: 20, y: 20}
+  m_Pivot: {x: 0.5, y: 0.5}
+--- !u!114 &1610229169
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 1610229167}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: fe87c0e1cc204ed48ad3b37840f39efc, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: 
+  m_Material: {fileID: 0}
+  m_Color: {r: 1, g: 1, b: 1, a: 0}
+  m_RaycastTarget: 1
+  m_RaycastPadding: {x: 0, y: 0, z: 0, w: 0}
+  m_Maskable: 1
+  m_OnCullStateChanged:
+    m_PersistentCalls:
+      m_Calls: []
+  m_Sprite: {fileID: 10901, guid: 0000000000000000f000000000000000, type: 0}
+  m_Type: 0
+  m_PreserveAspect: 0
+  m_FillCenter: 1
+  m_FillMethod: 4
+  m_FillAmount: 1
+  m_FillClockwise: 1
+  m_FillOrigin: 0
+  m_UseSpriteMesh: 0
+  m_PixelsPerUnitMultiplier: 1
+--- !u!222 &1610229170
+CanvasRenderer:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 1610229167}
+  m_CullTransparentMesh: 1
 --- !u!1 &1612155959
 GameObject:
   m_ObjectHideFlags: 0
@@ -2795,8 +3428,8 @@ MonoBehaviour:
   m_faceColor:
     serializedVersion: 2
     rgba: 4294967295
-  m_fontSize: 11.12
-  m_fontSizeBase: 11.12
+  m_fontSize: 10
+  m_fontSizeBase: 10
   m_fontWeight: 400
   m_enableAutoSizing: 0
   m_fontSizeMin: 18
@@ -3055,6 +3688,219 @@ RectTransform:
   m_AnchoredPosition: {x: 165, y: -46}
   m_SizeDelta: {x: 256.5465, y: 20}
   m_Pivot: {x: 0.5, y: 0.5}
+--- !u!1 &1822993216
+GameObject:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  serializedVersion: 6
+  m_Component:
+  - component: {fileID: 1822993217}
+  - component: {fileID: 1822993219}
+  - component: {fileID: 1822993218}
+  m_Layer: 5
+  m_Name: Background
+  m_TagString: Untagged
+  m_Icon: {fileID: 0}
+  m_NavMeshLayer: 0
+  m_StaticEditorFlags: 0
+  m_IsActive: 1
+--- !u!224 &1822993217
+RectTransform:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 1822993216}
+  m_LocalRotation: {x: -0, y: -0, z: -0, w: 1}
+  m_LocalPosition: {x: 0, y: 0, z: 0}
+  m_LocalScale: {x: 1, y: 1, z: 1}
+  m_ConstrainProportionsScale: 0
+  m_Children:
+  - {fileID: 1610229168}
+  m_Father: {fileID: 287146695}
+  m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
+  m_AnchorMin: {x: 0, y: 1}
+  m_AnchorMax: {x: 0, y: 1}
+  m_AnchoredPosition: {x: 30.9169, y: -10}
+  m_SizeDelta: {x: 61.8339, y: 20}
+  m_Pivot: {x: 0.5, y: 0.5}
+--- !u!114 &1822993218
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 1822993216}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: fe87c0e1cc204ed48ad3b37840f39efc, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: 
+  m_Material: {fileID: 0}
+  m_Color: {r: 1, g: 1, b: 1, a: 1}
+  m_RaycastTarget: 1
+  m_RaycastPadding: {x: 0, y: 0, z: 0, w: 0}
+  m_Maskable: 1
+  m_OnCullStateChanged:
+    m_PersistentCalls:
+      m_Calls: []
+  m_Sprite: {fileID: 21300000, guid: 9fd4a9656dd6f5440ab69b06cc178c57, type: 3}
+  m_Type: 0
+  m_PreserveAspect: 0
+  m_FillCenter: 1
+  m_FillMethod: 4
+  m_FillAmount: 1
+  m_FillClockwise: 1
+  m_FillOrigin: 0
+  m_UseSpriteMesh: 0
+  m_PixelsPerUnitMultiplier: 1
+--- !u!222 &1822993219
+CanvasRenderer:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 1822993216}
+  m_CullTransparentMesh: 1
+--- !u!1 &2008735539
+GameObject:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  serializedVersion: 6
+  m_Component:
+  - component: {fileID: 2008735540}
+  - component: {fileID: 2008735542}
+  - component: {fileID: 2008735541}
+  m_Layer: 5
+  m_Name: Label
+  m_TagString: Untagged
+  m_Icon: {fileID: 0}
+  m_NavMeshLayer: 0
+  m_StaticEditorFlags: 0
+  m_IsActive: 1
+--- !u!224 &2008735540
+RectTransform:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 2008735539}
+  m_LocalRotation: {x: -0, y: -0, z: -0, w: 1}
+  m_LocalPosition: {x: 0, y: 0, z: 0}
+  m_LocalScale: {x: 1, y: 0.76667, z: 1}
+  m_ConstrainProportionsScale: 0
+  m_Children: []
+  m_Father: {fileID: 287146695}
+  m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
+  m_AnchorMin: {x: 0, y: 0}
+  m_AnchorMax: {x: 1, y: 1}
+  m_AnchoredPosition: {x: 33.6, y: 0.1000061}
+  m_SizeDelta: {x: -66.834, y: -3}
+  m_Pivot: {x: 0.5, y: 0.5}
+--- !u!114 &2008735541
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 2008735539}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: f4688fdb7df04437aeb418b961361dc5, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: 
+  m_Material: {fileID: 0}
+  m_Color: {r: 1, g: 1, b: 1, a: 1}
+  m_RaycastTarget: 1
+  m_RaycastPadding: {x: 0, y: 0, z: 0, w: 0}
+  m_Maskable: 1
+  m_OnCullStateChanged:
+    m_PersistentCalls:
+      m_Calls: []
+  m_text: 'Play Narrator Explanation
+
+'
+  m_isRightToLeft: 0
+  m_fontAsset: {fileID: 11400000, guid: 8f586378b4e144a9851e7b34d9b748ee, type: 2}
+  m_sharedMaterial: {fileID: 2180264, guid: 8f586378b4e144a9851e7b34d9b748ee, type: 2}
+  m_fontSharedMaterials:
+  - {fileID: 2180264, guid: 8f586378b4e144a9851e7b34d9b748ee, type: 2}
+  m_fontMaterial: {fileID: 0}
+  m_fontMaterials: []
+  m_fontColor32:
+    serializedVersion: 2
+    rgba: 4294967295
+  m_fontColor: {r: 1, g: 1, b: 1, a: 1}
+  m_enableVertexGradient: 0
+  m_colorMode: 3
+  m_fontColorGradient:
+    topLeft: {r: 1, g: 1, b: 1, a: 1}
+    topRight: {r: 1, g: 1, b: 1, a: 1}
+    bottomLeft: {r: 1, g: 1, b: 1, a: 1}
+    bottomRight: {r: 1, g: 1, b: 1, a: 1}
+  m_fontColorGradientPreset: {fileID: 0}
+  m_spriteAsset: {fileID: 0}
+  m_tintAllSprites: 0
+  m_StyleSheet: {fileID: 0}
+  m_TextStyleHashCode: -1183493901
+  m_overrideHtmlColors: 0
+  m_faceColor:
+    serializedVersion: 2
+    rgba: 4294967295
+  m_fontSize: 10
+  m_fontSizeBase: 10
+  m_fontWeight: 400
+  m_enableAutoSizing: 0
+  m_fontSizeMin: 18
+  m_fontSizeMax: 72
+  m_fontStyle: 1
+  m_HorizontalAlignment: 1
+  m_VerticalAlignment: 256
+  m_textAlignment: 65535
+  m_characterSpacing: 0
+  m_wordSpacing: 0
+  m_lineSpacing: 0
+  m_lineSpacingMax: 0
+  m_paragraphSpacing: 0
+  m_charWidthMaxAdj: 0
+  m_enableWordWrapping: 1
+  m_wordWrappingRatios: 0.4
+  m_overflowMode: 0
+  m_linkedTextComponent: {fileID: 0}
+  parentLinkedComponent: {fileID: 0}
+  m_enableKerning: 1
+  m_enableExtraPadding: 0
+  checkPaddingRequired: 0
+  m_isRichText: 1
+  m_parseCtrlCharacters: 1
+  m_isOrthographic: 1
+  m_isCullingEnabled: 0
+  m_horizontalMapping: 0
+  m_verticalMapping: 0
+  m_uvLineOffset: 0
+  m_geometrySortingOrder: 0
+  m_IsTextObjectScaleStatic: 0
+  m_VertexBufferAutoSizeReduction: 0
+  m_useMaxVisibleDescender: 1
+  m_pageToDisplay: 1
+  m_margin: {x: 0, y: 0, z: 0, w: 0}
+  m_isUsingLegacyAnimationComponent: 0
+  m_isVolumetricText: 0
+  m_hasFontAssetChanged: 0
+  m_baseMaterial: {fileID: 0}
+  m_maskOffset: {x: 0, y: 0, z: 0, w: 0}
+--- !u!222 &2008735542
+CanvasRenderer:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 2008735539}
+  m_CullTransparentMesh: 1
 --- !u!1 &2039505022
 GameObject:
   m_ObjectHideFlags: 0

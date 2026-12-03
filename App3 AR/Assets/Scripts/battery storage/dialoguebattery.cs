@@ -1,4 +1,4 @@
-using System.Collections;
+﻿using System.Collections;
 using System.Collections.Generic;
 using TMPro;
 using UnityEngine;
@@ -13,6 +13,9 @@ public class dialoguebattery : MonoBehaviour
     public Button nextButton;
     public TextMeshProUGUI nextButtonText; // Changed to TMP
     public GameObject moreinfoToggle;
+    public TextMeshProUGUI housemanipulation;
+    public TextMeshProUGUI moreinfo;
+    public TextMeshProUGUI backmenu;
 
     [Header("Materials")]
     public Material sunboyDefaultMat;
@@ -24,6 +27,21 @@ public class dialoguebattery : MonoBehaviour
     public float typingSpeed = 0.05f; // Time between characters
 
     [Header("Dialogue Content")]
+    [TextArea(3, 10)]
+    public string[] dialogues_EN;
+
+    [TextArea(3, 10)]
+    public string[] dialogues_PT;
+
+    [TextArea(3, 10)]
+    public string[] dialogues_ES;
+
+    [TextArea(3, 10)]
+    public string[] dialogues_DE;
+
+    [TextArea(3, 10)]
+    public string[] dialogues_SK;
+
     [TextArea(3, 10)]
     public string[] dialogues; // Set this in the Inspector
 
@@ -42,10 +60,59 @@ public class dialoguebattery : MonoBehaviour
         if (nextButton != null)
         {
             nextButton.onClick.AddListener(NextDialogue);
+            switch (Language.Current)
+            {
+                case "PT": nextButtonText.text = "Seguinte"; break;
+                case "ES": nextButtonText.text = "Siguiente"; break;
+                case "DE": nextButtonText.text = "Weiter"; break;
+                case "SK": nextButtonText.text = "Ďalej"; break;
+                default: nextButtonText.text = "Next"; break;
+            }
         }
 
+        switch (Language.Current)
+        {
+            case "PT": housemanipulation.text = "Manipulação da Casa"; break;
+            case "ES": housemanipulation.text = "Alternar manipulación del modelo"; break;
+            case "DE": housemanipulation.text = "Steuerung umschalten"; break;
+            case "SK": housemanipulation.text = "Manipulácia s modelom"; break;
+            default: housemanipulation.text = "Model Manipulation Toggle"; break;
+        }
+
+        switch (Language.Current)
+        {
+            case "PT": moreinfo.text = "Mais Informação"; break;
+            case "ES": moreinfo.text = "Más información"; break;
+            case "DE": moreinfo.text = "Mehr Informationen"; break;
+            case "SK": moreinfo.text = "Viac informácií"; break;
+            default: moreinfo.text = "More Info"; break;
+        }
+
+        switch (Language.Current)
+        {
+            case "PT": backmenu.text = "Regressar ao Menu Principal"; break;
+            case "ES": backmenu.text = "Volver al menú principal"; break;
+            case "DE": backmenu.text = "Zurück zum Hauptmenü"; break;
+            case "SK": backmenu.text = "Návrat do hlavného menu"; break;
+            default: backmenu.text = "Back to Main Menu"; break;
+        }
+
+
+        ApplyLanguage();
         // Start with the first dialogue
         StartDialogue();
+    }
+
+    private void ApplyLanguage()
+    {
+        switch (Language.Current)
+        {
+            case "PT": dialogues = dialogues_PT; break;
+            case "ES": dialogues = dialogues_ES; break;
+            case "DE": dialogues = dialogues_DE; break;
+            case "SK": dialogues = dialogues_SK; break;
+            default: dialogues = dialogues_EN; break;
+        }
     }
 
     public void StartDialogue()

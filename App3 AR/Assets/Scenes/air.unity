@@ -350,6 +350,12 @@ MonoBehaviour:
   dialogueText: {fileID: 998899919}
   nextButton: {fileID: 944897112}
   nextButtonText: {fileID: 944897113}
+  housemanipulation: {fileID: 1150403233}
+  backmenu: {fileID: 1382583492}
+  coldWeather: {fileID: 2083408562}
+  hotWeather: {fileID: 2016535221}
+  representative: {fileID: 2069083556}
+  thermostatInfo: {fileID: 684799848}
   heatPumpDefaultMat: {fileID: -1297869518082289475, guid: 8d8472b5e1d54ea4a851533342848718, type: 3}
   acIndoorDefaultMat: {fileID: -3763230954072584599, guid: 3bff404e36be80a4ebcd282823b083bf, type: 3}
   shaderHologram: {fileID: 2100000, guid: 990a06ffeda43734e864d545330e132e, type: 2}
@@ -357,6 +363,146 @@ MonoBehaviour:
   summerToggle: {fileID: 1801219973}
   thermostatToggle: {fileID: 1253696050}
   typingSpeed: 1e-19
+  dialogues_EN:
+  - First, look for flat surfaces on your room, and wait for green surfaces to load
+    and show up on the screen. You can then tap in which surface you want to display
+    the experience.
+  - You can move, rotate and scale the model using touch gestures. When you're satisfied,
+    tap the Model Manipulation toggle to disable movement and lock the system in
+    place. You can turn manipulation back on later to reposition the model.
+  - "(The outdoor unit is highlighted for clarity.) Air-to-air heat pumps transfer
+    heat between outside and inside. In winter the pump extracts heat from outside
+    air and brings it indoors. In summer the process reverses and the system removes
+    heat from inside to cool the space. \r"
+  - Choose Winter or Summer to view airflow. Blue arrows = cold air. Red arrows =
+    hot air. The animated arrows show how the pump moves heat from one place to another.
+  - '(Now the indoor unit is highlighted.) The indoor unit distributes conditioned
+    air. In heating mode it releases warm air into the room. In cooling mode it absorbs
+    warm indoor air which is expelled outside. '
+  - Now, you will be able to see the difference in consumption before and after installing
+    a smart thermostat in the room. Press the thermostat button to see more.
+  - "By connecting a smart thermostat to the heat pump, users can monitor and improve
+    the system\u2019s efficiency."
+  - The thermostat optimizes heating and cooling cycles, reducing energy waste while
+    maintaining comfort. It also adds convenience, allowing remote control of the
+    heat pump, even if the unit itself has no built-in smart features.
+  dialogues_PT:
+  - "Primeiro, procura por superf\xEDcies planas no teu quarto e aguarda que superf\xEDcies
+    verdes carreguem e apare\xE7am no ecr\xE3. Depois, podes tocar numa dessas superf\xEDcies
+    onde queres apresentar a experi\xEAncia."
+  - "Podes mover, rodar e redimensionar o modelo utilizando a tua m\xE3o. Quando
+    estiveres satisfeito, toca no bot\xE3o \u201CManipula\xE7\xE3o do Modelo\u201D
+    para desativar o movimento e fixar o sistema no lugar. Podes reativar a manipula\xE7\xE3o
+    mais tarde para reposicionar o modelo."
+  - "(A unidade exterior est\xE1 destacada para maior clareza.) As bombas de calor
+    ar-ar transferem calor entre o exterior e o interior. No inverno, a bomba extrai
+    calor do ar exterior e transporta-o para dentro de casa. No ver\xE3o, o processo
+    inverte-se e o sistema remove o calor do interior para arrefecer o espa\xE7o."
+  - "Escolhe Inverno ou Ver\xE3o para visualizar o fluxo de ar. Setas azuis = ar
+    frio. Setas vermelhas = ar quente. As setas animadas mostram como a bomba transfere
+    o calor de um local para outro."
+  - "(Agora a unidade interior est\xE1 destacada.) A unidade interior distribui o
+    ar climatizado. Em modo de aquecimento, liberta ar quente para a divis\xE3o.
+    Em modo de arrefecimento, absorve o ar quente do interior, que \xE9 expelido
+    para o exterior."
+  - "Agora, poder\xE1s ver a diferen\xE7a no consumo antes e depois da instala\xE7\xE3o
+    de um term\xF3stato inteligente na divis\xE3o. Prime o bot\xE3o do term\xF3stato
+    para saber mais."
+  - "Ao ligar um term\xF3stato inteligente \xE0 bomba de calor, os utilizadores podem
+    monitorizar e melhorar a efici\xEAncia do sistema."
+  - "O term\xF3stato otimiza os ciclos de aquecimento e arrefecimento, reduzindo
+    o desperd\xEDcio de energia enquanto mant\xE9m o conforto. Tamb\xE9m oferece
+    maior conveni\xEAncia, permitindo o controlo remoto da bomba de calor, mesmo
+    que a pr\xF3pria unidade n\xE3o possua funcionalidades inteligentes integradas."
+  dialogues_ES:
+  - "En primer lugar, busca superficies planas en tu habitaci\xF3n y espera a que
+    las superficies verdes se carguen y aparezcan en la pantalla. A continuaci\xF3n,
+    puedes tocar la superficie en la que deseas mostrar la experiencia."
+  - "Puede mover, girar y escalar el modelo utilizando gestos t\xE1ctiles. Cuando
+    est\xE9 satisfecho, pulse el bot\xF3n de manipulaci\xF3n del modelo para desactivar
+    el movimiento y bloquear el sistema en su posici\xF3n. Puede volver a activar
+    la manipulaci\xF3n m\xE1s tarde para cambiar la posici\xF3n del modelo."
+  - (La unidad exterior se ha resaltado para mayor claridad). Las bombas de calor
+    aire-aire transfieren calor entre el exterior y el interior. En invierno, la
+    bomba extrae calor del aire exterior y lo lleva al interior. En verano, el proceso
+    se invierte y el sistema elimina el calor del interior para enfriar el espacio.
+  - "Seleccione invierno o verano para ver el flujo de aire. Flechas azules = aire
+    fr\xEDo. Flechas rojas = aire caliente. Las flechas animadas muestran c\xF3mo
+    la bomba traslada el calor de un lugar a otro."
+  - "(Ahora se resalta la unidad interior). La unidad interior distribuye el aire
+    acondicionado. En modo calefacci\xF3n, libera aire caliente en la habitaci\xF3n.
+    En modo refrigeraci\xF3n, absorbe el aire caliente del interior y lo expulsa
+    al exterior."
+  - "Ahora podr\xE1s ver la diferencia en el consumo antes y despu\xE9s de instalar
+    un termostato inteligente en la habitaci\xF3n. Pulsa el bot\xF3n del termostato
+    para ver m\xE1s."
+  - Al conectar un termostato inteligente a la bomba de calor, los usuarios pueden
+    supervisar y mejorar la eficiencia del sistema.
+  - "El termostato optimiza los ciclos de calefacci\xF3n y refrigeraci\xF3n, reduciendo
+    el desperdicio de energ\xEDa y manteniendo el confort. Tambi\xE9n a\xF1ade comodidad,
+    ya que permite controlar a distancia la bomba de calor, incluso si la unidad
+    en s\xED no tiene funciones inteligentes integradas."
+  dialogues_DE:
+  - "Suchen Sie zun\xE4chst nach ebenen Fl\xE4chen in Ihrem Raum. Warten Sie, bis
+    gr\xFCne Fl\xE4chen geladen werden und auf dem Bildschirm erscheinen. Tippen
+    Sie anschlie\xDFend auf die Fl\xE4che, auf der das AR-Modell angezeigt werden
+    soll."
+  - "Sie k\xF6nnen das Modell mit Touch-Gesten bewegen, drehen und skalieren. Wenn
+    Sie zufrieden sind, tippen Sie auf den Umschalter f\xFCr die Modellmanipulation,
+    um die Bewegung zu deaktivieren und das System zu fixieren. Sie k\xF6nnen die
+    Manipulation sp\xE4ter wieder aktivieren, um das Modell neu zu positionieren."
+  - "(Die Au\xDFeneinheit ist zur besseren Darstellung hervorgehoben.) Luft-Luft-W\xE4rmepumpen
+    \xFCbertragen W\xE4rme zwischen Au\xDFen- und Innenbereich. Im Winter entzieht
+    die Pumpe der Au\xDFenluft W\xE4rme und leitet sie nach innen. Im Sommer l\xE4uft
+    der Prozess umgekehrt: Die Anlage entzieht dem Innenraum W\xE4rme, um den Raum
+    zu k\xFChlen."
+  - "W\xE4hlen Sie \u201EWinter\u201C oder \u201ESommer\u201C, um den Luftstrom zu
+    sehen. Blaue Pfeile = kalte Luft, rote Pfeile = warme Luft. Die animierten Pfeile
+    zeigen, wie die W\xE4rmepumpe W\xE4rme von einem Ort zum anderen transportiert."
+  - "(Jetzt ist die Inneneinheit hervorgehoben.) Die Inneneinheit verteilt die aufbereitete
+    Luft. Im Heizbetrieb gibt sie warme Luft in den Raum ab, im K\xFChlbetrieb nimmt
+    sie warme Raumluft auf und leitet sie nach au\xDFen."
+  - "Nun k\xF6nnen Sie den Unterschied im Energieverbrauch vor und nach der Installation
+    eines smarten Thermostats im Raum sehen. Dr\xFCcken Sie die Thermostat-Taste,
+    um weitere Informationen anzuzeigen."
+  - "Durch die Verbindung eines smarten Thermostats mit der W\xE4rmepumpe k\xF6nnen
+    Nutzer die Effizienz des Systems \xFCberwachen und optimieren."
+  - "Das Thermostat optimiert Heiz- und K\xFChlzyklen, reduziert Energieverschwendung
+    und sorgt gleichzeitig f\xFCr Komfort. Zudem bietet es Funktionen, da die W\xE4rmepumpe
+    auch aus der Ferne gesteuert werden kann \u2013 selbst wenn das Ger\xE4t selbst
+    keine integrierten Smart-Funktionen besitzt."
+  dialogues_SK:
+  - "Najsk\xF4r vyh\u013Eadajte rovn\xE9 plochy v miestnosti a po\u010Dkajte, k\xFDm
+    sa na obrazovke na\u010D\xEDtaj\xFA a zobrazia zelen\xE9 plochy. Potom dotykom
+    ozna\u010Dte povrch, na ktorom chcete zobrazi\u0165 realitu."
+  - "Model m\xF4\u017Eete pres\xFAva\u0165, ot\xE1\u010Da\u0165 a \u0161k\xE1lova\u0165
+    pomocou dotykov\xFDch gest. Po dokon\u010Den\xED \xFAprav, kliknite na prep\xEDna\u010D
+    \u201CManipul\xE1cia s modelom\u201D, \u010D\xEDm deaktivujete pohyb a uzamknete
+    syst\xE9m na mieste. Manipul\xE1ciu m\xF4\u017Eete nesk\xF4r op\xE4\u0165 zapn\xFA\u0165
+    na pres\xFAvanie modelu."
+  - "(Vonkaj\u0161ia jednotka je pre preh\u013Eadnos\u0165 zv\xFDraznen\xE1.) Tepeln\xE9
+    \u010Derpadl\xE1 typu vdzuch-vzduch pren\xE1\u0161aj\xFA teplo medzi vonkaj\u0161\xEDm
+    a vn\xFAtorn\xFDm prostred\xEDm. V zime \u010Derpadlo odober\xE1 teplo z vonkaj\u0161ieho
+    vzduchu a priv\xE1dza ho do interi\xE9ru. V lete sa proces obr\xE1ti a syst\xE9m
+    odober\xE1 teplo z vn\xFAtorn\xE9ho prostredia, \u010D\xEDm priestor ochladzuje."
+  - "Vyberte mo\u017Enos\u0165 Zima alebo Leto, aby ste zobrazili pr\xFAdenie vzduchu.
+    Modr\xE9 \u0161\xEDpky = studen\xFD vzduch. \u010Cerven\xE9 \u0161\xEDpky = tepl\xFD
+    vzduch. Animovan\xE9 \u0161\xEDpky zobrazuj\xFA, ako \u010Derpadlo pren\xE1\u0161a
+    teplo z jedn\xE9ho prostredia do druh\xE9ho."
+  - "(Teraz je zv\xFDraznen\xE1 vn\xFAtorn\xE1 jednotka.) Vn\xFAtorn\xE1 jednotka
+    rozv\xE1dza klimatizovan\xFD vzduch. Vo vykurovacom re\u017Eime uvo\u013E\u0148uje
+    tepl\xFD vzduch do miestnosti. V re\u017Eime chladenia absorbuje tepl\xFD vzduch
+    z interi\xE9ru a odv\xE1dza ho von."
+  - "Teraz budete m\xF4c\u0165 vidie\u0165 rozdiel v spotrebe pred a po in\u0161tal\xE1cii
+    inteligentn\xE9ho termostatu v miestnosti. Stla\u010Dte tla\u010Didlo termostatu
+    pre viac inform\xE1ci\xED."
+  - "Pripojen\xEDm inteligentn\xE9ho termostatu k tepeln\xE9mu \u010Derpadlu m\xF4\u017Eu
+    pou\u017E\xEDvatelia sledova\u0165 a zlep\u0161ova\u0165 efekt\xEDvnos\u0165
+    syst\xE9mu."
+  - "Termostat optimalizuje cykly vykurovania a chladenia, \u010D\xEDm \u0161etr\xED
+    energiu a z\xE1rove\u0148 zachov\xE1va komfort. Prispieva k pohodliu, preto\u017Ee
+    umo\u017E\u0148uje dia\u013Ekov\xE9 ovl\xE1danie tepeln\xE9ho \u010Derpadla,
+    aj ke\u010F samotn\xE1 jednotka nem\xE1 zabudovan\xE9 inteligentn\xE9 funkcie."
   dialogues:
   - First, look for flat surfaces on your room, and wait for green surfaces to load
     and show up on the screen. You can then tap in which surface you want to display
@@ -380,6 +526,221 @@ MonoBehaviour:
   - The thermostat optimizes heating and cooling cycles, reducing energy waste while
     maintaining comfort. It also adds convenience, allowing remote control of the
     heat pump, even if the unit itself has no built-in smart features.
+--- !u!1 &252198961
+GameObject:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  serializedVersion: 6
+  m_Component:
+  - component: {fileID: 252198962}
+  - component: {fileID: 252198965}
+  - component: {fileID: 252198964}
+  - component: {fileID: 252198963}
+  m_Layer: 5
+  m_Name: Narrator Button
+  m_TagString: Untagged
+  m_Icon: {fileID: 0}
+  m_NavMeshLayer: 0
+  m_StaticEditorFlags: 0
+  m_IsActive: 1
+--- !u!224 &252198962
+RectTransform:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 252198961}
+  m_LocalRotation: {x: -0, y: -0, z: -0, w: 1}
+  m_LocalPosition: {x: 0, y: 0, z: 0}
+  m_LocalScale: {x: 1.0514855, y: 2.1642768, z: 1.0514855}
+  m_ConstrainProportionsScale: 0
+  m_Children:
+  - {fileID: 1551758427}
+  - {fileID: 1758862319}
+  - {fileID: 472510974}
+  m_Father: {fileID: 1242831002}
+  m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
+  m_AnchorMin: {x: 0, y: 1}
+  m_AnchorMax: {x: 0, y: 1}
+  m_AnchoredPosition: {x: 166, y: -111.999756}
+  m_SizeDelta: {x: 256.5465, y: 20}
+  m_Pivot: {x: 0.5, y: 0.5}
+--- !u!82 &252198963
+AudioSource:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 252198961}
+  m_Enabled: 1
+  serializedVersion: 4
+  OutputAudioMixerGroup: {fileID: 0}
+  m_audioClip: {fileID: 0}
+  m_PlayOnAwake: 1
+  m_Volume: 1
+  m_Pitch: 1
+  Loop: 0
+  Mute: 0
+  Spatialize: 0
+  SpatializePostEffects: 0
+  Priority: 128
+  DopplerLevel: 1
+  MinDistance: 1
+  MaxDistance: 500
+  Pan2D: 0
+  rolloffMode: 0
+  BypassEffects: 0
+  BypassListenerEffects: 0
+  BypassReverbZones: 0
+  rolloffCustomCurve:
+    serializedVersion: 2
+    m_Curve:
+    - serializedVersion: 3
+      time: 0
+      value: 1
+      inSlope: 0
+      outSlope: 0
+      tangentMode: 0
+      weightedMode: 0
+      inWeight: 0.33333334
+      outWeight: 0.33333334
+    - serializedVersion: 3
+      time: 1
+      value: 0
+      inSlope: 0
+      outSlope: 0
+      tangentMode: 0
+      weightedMode: 0
+      inWeight: 0.33333334
+      outWeight: 0.33333334
+    m_PreInfinity: 2
+    m_PostInfinity: 2
+    m_RotationOrder: 4
+  panLevelCustomCurve:
+    serializedVersion: 2
+    m_Curve:
+    - serializedVersion: 3
+      time: 0
+      value: 0
+      inSlope: 0
+      outSlope: 0
+      tangentMode: 0
+      weightedMode: 0
+      inWeight: 0.33333334
+      outWeight: 0.33333334
+    m_PreInfinity: 2
+    m_PostInfinity: 2
+    m_RotationOrder: 4
+  spreadCustomCurve:
+    serializedVersion: 2
+    m_Curve:
+    - serializedVersion: 3
+      time: 0
+      value: 0
+      inSlope: 0
+      outSlope: 0
+      tangentMode: 0
+      weightedMode: 0
+      inWeight: 0.33333334
+      outWeight: 0.33333334
+    m_PreInfinity: 2
+    m_PostInfinity: 2
+    m_RotationOrder: 4
+  reverbZoneMixCustomCurve:
+    serializedVersion: 2
+    m_Curve:
+    - serializedVersion: 3
+      time: 0
+      value: 1
+      inSlope: 0
+      outSlope: 0
+      tangentMode: 0
+      weightedMode: 0
+      inWeight: 0.33333334
+      outWeight: 0.33333334
+    m_PreInfinity: 2
+    m_PostInfinity: 2
+    m_RotationOrder: 4
+--- !u!114 &252198964
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 252198961}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 0313c430b5bcf1c4ba4b5265d7488715, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: 
+  audioEN: {fileID: 8300000, guid: f11db359eb0e461409dadc96057c9f9d, type: 3}
+  audioPT: {fileID: 8300000, guid: 09a5e83af782449428291952da96502f, type: 3}
+  audioES: {fileID: 8300000, guid: 437f0a57240cd254da7e7a4b9bc9ca5c, type: 3}
+  audioDE: {fileID: 8300000, guid: 6e6a54e09a0525949b711515f3d0b812, type: 3}
+  audioSK: {fileID: 8300000, guid: 031ce1805d898d34ab26bf0198b731e8, type: 3}
+  narratorButtonText: {fileID: 472510975}
+--- !u!114 &252198965
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 252198961}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 9085046f02f69544eb97fd06b6048fe2, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: 
+  m_Navigation:
+    m_Mode: 3
+    m_WrapAround: 0
+    m_SelectOnUp: {fileID: 0}
+    m_SelectOnDown: {fileID: 0}
+    m_SelectOnLeft: {fileID: 0}
+    m_SelectOnRight: {fileID: 0}
+  m_Transition: 0
+  m_Colors:
+    m_NormalColor: {r: 1, g: 0.9104482, b: 0, a: 1}
+    m_HighlightedColor: {r: 0, g: 0.15657902, b: 1, a: 1}
+    m_PressedColor: {r: 1, g: 0, b: 0.78853893, a: 1}
+    m_SelectedColor: {r: 0, g: 1, b: 0.116413355, a: 1}
+    m_DisabledColor: {r: 1, g: 0, b: 0.0034427643, a: 0.5019608}
+    m_ColorMultiplier: 1
+    m_FadeDuration: 0.1
+  m_SpriteState:
+    m_HighlightedSprite: {fileID: 0}
+    m_PressedSprite: {fileID: 0}
+    m_SelectedSprite: {fileID: 0}
+    m_DisabledSprite: {fileID: 21300000, guid: f646b49cb6094e645b3e11db36b4707a, type: 3}
+  m_AnimationTriggers:
+    m_NormalTrigger: Normal
+    m_HighlightedTrigger: Highlighted
+    m_PressedTrigger: Pressed
+    m_SelectedTrigger: Selected
+    m_DisabledTrigger: Disabled
+  m_Interactable: 1
+  m_TargetGraphic: {fileID: 1758862320}
+  toggleTransition: 1
+  graphic: {fileID: 578703368}
+  m_Group: {fileID: 0}
+  onValueChanged:
+    m_PersistentCalls:
+      m_Calls:
+      - m_Target: {fileID: 252198964}
+        m_TargetAssemblyTypeName: NarratorAudio, Assembly-CSharp
+        m_MethodName: ToggleNarration
+        m_Mode: 1
+        m_Arguments:
+          m_ObjectArgument: {fileID: 0}
+          m_ObjectArgumentAssemblyTypeName: UnityEngine.Object, UnityEngine
+          m_IntArgument: 0
+          m_FloatArgument: 0
+          m_StringArgument: 
+          m_BoolArgument: 0
+        m_CallState: 2
+  m_IsOn: 1
 --- !u!1 &260880064
 GameObject:
   m_ObjectHideFlags: 0
@@ -517,6 +878,143 @@ Transform:
   m_Children: []
   m_Father: {fileID: 0}
   m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
+--- !u!1 &472510973
+GameObject:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  serializedVersion: 6
+  m_Component:
+  - component: {fileID: 472510974}
+  - component: {fileID: 472510976}
+  - component: {fileID: 472510975}
+  m_Layer: 5
+  m_Name: Label
+  m_TagString: Untagged
+  m_Icon: {fileID: 0}
+  m_NavMeshLayer: 0
+  m_StaticEditorFlags: 0
+  m_IsActive: 1
+--- !u!224 &472510974
+RectTransform:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 472510973}
+  m_LocalRotation: {x: -0, y: -0, z: -0, w: 1}
+  m_LocalPosition: {x: 0, y: 0, z: 0}
+  m_LocalScale: {x: 1, y: 0.76667, z: 1}
+  m_ConstrainProportionsScale: 0
+  m_Children: []
+  m_Father: {fileID: 252198962}
+  m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
+  m_AnchorMin: {x: 0, y: 0}
+  m_AnchorMax: {x: 1, y: 1}
+  m_AnchoredPosition: {x: 33.6, y: 0.1000061}
+  m_SizeDelta: {x: -66.834, y: -3}
+  m_Pivot: {x: 0.5, y: 0.5}
+--- !u!114 &472510975
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 472510973}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: f4688fdb7df04437aeb418b961361dc5, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: 
+  m_Material: {fileID: 0}
+  m_Color: {r: 1, g: 1, b: 1, a: 1}
+  m_RaycastTarget: 1
+  m_RaycastPadding: {x: 0, y: 0, z: 0, w: 0}
+  m_Maskable: 1
+  m_OnCullStateChanged:
+    m_PersistentCalls:
+      m_Calls: []
+  m_text: 'Play Narrator Explanation
+
+'
+  m_isRightToLeft: 0
+  m_fontAsset: {fileID: 11400000, guid: 8f586378b4e144a9851e7b34d9b748ee, type: 2}
+  m_sharedMaterial: {fileID: 2180264, guid: 8f586378b4e144a9851e7b34d9b748ee, type: 2}
+  m_fontSharedMaterials:
+  - {fileID: 2180264, guid: 8f586378b4e144a9851e7b34d9b748ee, type: 2}
+  m_fontMaterial: {fileID: 0}
+  m_fontMaterials: []
+  m_fontColor32:
+    serializedVersion: 2
+    rgba: 4294967295
+  m_fontColor: {r: 1, g: 1, b: 1, a: 1}
+  m_enableVertexGradient: 0
+  m_colorMode: 3
+  m_fontColorGradient:
+    topLeft: {r: 1, g: 1, b: 1, a: 1}
+    topRight: {r: 1, g: 1, b: 1, a: 1}
+    bottomLeft: {r: 1, g: 1, b: 1, a: 1}
+    bottomRight: {r: 1, g: 1, b: 1, a: 1}
+  m_fontColorGradientPreset: {fileID: 0}
+  m_spriteAsset: {fileID: 0}
+  m_tintAllSprites: 0
+  m_StyleSheet: {fileID: 0}
+  m_TextStyleHashCode: -1183493901
+  m_overrideHtmlColors: 0
+  m_faceColor:
+    serializedVersion: 2
+    rgba: 4294967295
+  m_fontSize: 10
+  m_fontSizeBase: 10
+  m_fontWeight: 400
+  m_enableAutoSizing: 0
+  m_fontSizeMin: 18
+  m_fontSizeMax: 72
+  m_fontStyle: 1
+  m_HorizontalAlignment: 1
+  m_VerticalAlignment: 256
+  m_textAlignment: 65535
+  m_characterSpacing: 0
+  m_wordSpacing: 0
+  m_lineSpacing: 0
+  m_lineSpacingMax: 0
+  m_paragraphSpacing: 0
+  m_charWidthMaxAdj: 0
+  m_enableWordWrapping: 1
+  m_wordWrappingRatios: 0.4
+  m_overflowMode: 0
+  m_linkedTextComponent: {fileID: 0}
+  parentLinkedComponent: {fileID: 0}
+  m_enableKerning: 1
+  m_enableExtraPadding: 0
+  checkPaddingRequired: 0
+  m_isRichText: 1
+  m_parseCtrlCharacters: 1
+  m_isOrthographic: 1
+  m_isCullingEnabled: 0
+  m_horizontalMapping: 0
+  m_verticalMapping: 0
+  m_uvLineOffset: 0
+  m_geometrySortingOrder: 0
+  m_IsTextObjectScaleStatic: 0
+  m_VertexBufferAutoSizeReduction: 0
+  m_useMaxVisibleDescender: 1
+  m_pageToDisplay: 1
+  m_margin: {x: 0, y: 0, z: 0, w: 0}
+  m_isUsingLegacyAnimationComponent: 0
+  m_isVolumetricText: 0
+  m_hasFontAssetChanged: 0
+  m_baseMaterial: {fileID: 0}
+  m_maskOffset: {x: 0, y: 0, z: 0, w: 0}
+--- !u!222 &472510976
+CanvasRenderer:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 472510973}
+  m_CullTransparentMesh: 1
 --- !u!1 &479146717
 GameObject:
   m_ObjectHideFlags: 0
@@ -638,6 +1136,81 @@ Transform:
   m_Children: []
   m_Father: {fileID: 0}
   m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
+--- !u!1 &578703366
+GameObject:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  serializedVersion: 6
+  m_Component:
+  - component: {fileID: 578703367}
+  - component: {fileID: 578703369}
+  - component: {fileID: 578703368}
+  m_Layer: 5
+  m_Name: Checkmark
+  m_TagString: Untagged
+  m_Icon: {fileID: 0}
+  m_NavMeshLayer: 0
+  m_StaticEditorFlags: 0
+  m_IsActive: 1
+--- !u!224 &578703367
+RectTransform:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 578703366}
+  m_LocalRotation: {x: -0, y: -0, z: -0, w: 1}
+  m_LocalPosition: {x: 0, y: 0, z: 0}
+  m_LocalScale: {x: 1, y: 1, z: 1}
+  m_ConstrainProportionsScale: 0
+  m_Children: []
+  m_Father: {fileID: 1758862319}
+  m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
+  m_AnchorMin: {x: 0.5, y: 0.5}
+  m_AnchorMax: {x: 0.5, y: 0.5}
+  m_AnchoredPosition: {x: 0, y: 0}
+  m_SizeDelta: {x: 20, y: 20}
+  m_Pivot: {x: 0.5, y: 0.5}
+--- !u!114 &578703368
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 578703366}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: fe87c0e1cc204ed48ad3b37840f39efc, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: 
+  m_Material: {fileID: 0}
+  m_Color: {r: 1, g: 1, b: 1, a: 0}
+  m_RaycastTarget: 1
+  m_RaycastPadding: {x: 0, y: 0, z: 0, w: 0}
+  m_Maskable: 1
+  m_OnCullStateChanged:
+    m_PersistentCalls:
+      m_Calls: []
+  m_Sprite: {fileID: 10901, guid: 0000000000000000f000000000000000, type: 0}
+  m_Type: 0
+  m_PreserveAspect: 0
+  m_FillCenter: 1
+  m_FillMethod: 4
+  m_FillAmount: 1
+  m_FillClockwise: 1
+  m_FillOrigin: 0
+  m_UseSpriteMesh: 0
+  m_PixelsPerUnitMultiplier: 1
+--- !u!222 &578703369
+CanvasRenderer:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 578703366}
+  m_CullTransparentMesh: 1
 --- !u!1 &607659595
 GameObject:
   m_ObjectHideFlags: 0
@@ -747,8 +1320,8 @@ RectTransform:
   m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
   m_AnchorMin: {x: 0, y: 0}
   m_AnchorMax: {x: 1, y: 1}
-  m_AnchoredPosition: {x: 33.6, y: 0.1000061}
-  m_SizeDelta: {x: -66.834, y: -3}
+  m_AnchoredPosition: {x: 11.302694, y: 0.000022888184}
+  m_SizeDelta: {x: -111.4286, y: 6.0867}
   m_Pivot: {x: 0.5, y: 0.5}
 --- !u!114 &684799848
 MonoBehaviour:
@@ -798,8 +1371,8 @@ MonoBehaviour:
   m_faceColor:
     serializedVersion: 2
     rgba: 4294967295
-  m_fontSize: 13.6
-  m_fontSizeBase: 13.6
+  m_fontSize: 9
+  m_fontSizeBase: 9
   m_fontWeight: 400
   m_enableAutoSizing: 0
   m_fontSizeMin: 18
@@ -1322,16 +1895,16 @@ RectTransform:
   m_GameObject: {fileID: 835944960}
   m_LocalRotation: {x: 0, y: 0, z: 0, w: 1}
   m_LocalPosition: {x: 0, y: 0, z: 0}
-  m_LocalScale: {x: 0.89604586, y: 0.89604586, z: 0.89604586}
+  m_LocalScale: {x: 0.7904469, y: 0.7904469, z: 0.7904469}
   m_ConstrainProportionsScale: 0
   m_Children:
   - {fileID: 998899917}
   - {fileID: 944897115}
   m_Father: {fileID: 1242831002}
   m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
-  m_AnchorMin: {x: 0, y: 1}
-  m_AnchorMax: {x: 0, y: 1}
-  m_AnchoredPosition: {x: 478, y: -477.54}
+  m_AnchorMin: {x: 0.5, y: 1}
+  m_AnchorMax: {x: 0.5, y: 1}
+  m_AnchoredPosition: {x: 0, y: -480.12}
   m_SizeDelta: {x: 1041.694, y: 144.3343}
   m_Pivot: {x: 0.5, y: 0.5}
 --- !u!114 &835944963
@@ -1813,8 +2386,8 @@ MonoBehaviour:
   m_faceColor:
     serializedVersion: 2
     rgba: 4294967295
-  m_fontSize: 30
-  m_fontSizeBase: 30
+  m_fontSize: 22
+  m_fontSizeBase: 22
   m_fontWeight: 400
   m_enableAutoSizing: 0
   m_fontSizeMin: 18
@@ -2099,8 +2672,8 @@ MonoBehaviour:
   m_faceColor:
     serializedVersion: 2
     rgba: 4294967295
-  m_fontSize: 13.6
-  m_fontSizeBase: 13.6
+  m_fontSize: 10
+  m_fontSizeBase: 10
   m_fontWeight: 400
   m_enableAutoSizing: 0
   m_fontSizeMin: 18
@@ -2328,7 +2901,7 @@ RectTransform:
   m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
   m_AnchorMin: {x: 0, y: 1}
   m_AnchorMax: {x: 0, y: 1}
-  m_AnchoredPosition: {x: 837, y: -124}
+  m_AnchoredPosition: {x: 736, y: -124}
   m_SizeDelta: {x: 200.05469, y: 20}
   m_Pivot: {x: 0.5, y: 0.5}
 --- !u!114 &1222882979
@@ -2493,6 +3066,7 @@ RectTransform:
   - {fileID: 1801219974}
   - {fileID: 835944962}
   - {fileID: 74750640}
+  - {fileID: 252198962}
   m_Father: {fileID: 0}
   m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
   m_AnchorMin: {x: 0, y: 0}
@@ -2974,8 +3548,8 @@ MonoBehaviour:
   m_faceColor:
     serializedVersion: 2
     rgba: 4294967295
-  m_fontSize: 11.12
-  m_fontSizeBase: 11.12
+  m_fontSize: 10
+  m_fontSizeBase: 10
   m_fontWeight: 400
   m_enableAutoSizing: 0
   m_fontSizeMin: 18
@@ -3099,6 +3673,81 @@ CanvasRenderer:
   m_PrefabAsset: {fileID: 0}
   m_GameObject: {fileID: 1537115130}
   m_CullTransparentMesh: 1
+--- !u!1 &1551758426
+GameObject:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  serializedVersion: 6
+  m_Component:
+  - component: {fileID: 1551758427}
+  - component: {fileID: 1551758429}
+  - component: {fileID: 1551758428}
+  m_Layer: 5
+  m_Name: Panel
+  m_TagString: Untagged
+  m_Icon: {fileID: 0}
+  m_NavMeshLayer: 0
+  m_StaticEditorFlags: 0
+  m_IsActive: 1
+--- !u!224 &1551758427
+RectTransform:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 1551758426}
+  m_LocalRotation: {x: 0, y: 0, z: 0, w: 1}
+  m_LocalPosition: {x: 0, y: 0, z: 0}
+  m_LocalScale: {x: 1, y: 1, z: 1}
+  m_ConstrainProportionsScale: 0
+  m_Children: []
+  m_Father: {fileID: 252198962}
+  m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
+  m_AnchorMin: {x: 0, y: 1}
+  m_AnchorMax: {x: 0, y: 1}
+  m_AnchoredPosition: {x: 128.66782, y: -9.999998}
+  m_SizeDelta: {x: 266.0603, y: 28.0536}
+  m_Pivot: {x: 0.5, y: 0.5}
+--- !u!114 &1551758428
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 1551758426}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: fe87c0e1cc204ed48ad3b37840f39efc, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: 
+  m_Material: {fileID: 0}
+  m_Color: {r: 1, g: 1, b: 1, a: 0.6039216}
+  m_RaycastTarget: 1
+  m_RaycastPadding: {x: 0, y: 0, z: 0, w: 0}
+  m_Maskable: 1
+  m_OnCullStateChanged:
+    m_PersistentCalls:
+      m_Calls: []
+  m_Sprite: {fileID: 21300000, guid: 538d74e6d602e9d4a953ae8fcd839da5, type: 3}
+  m_Type: 0
+  m_PreserveAspect: 0
+  m_FillCenter: 1
+  m_FillMethod: 4
+  m_FillAmount: 1
+  m_FillClockwise: 1
+  m_FillOrigin: 0
+  m_UseSpriteMesh: 0
+  m_PixelsPerUnitMultiplier: 1
+--- !u!222 &1551758429
+CanvasRenderer:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 1551758426}
+  m_CullTransparentMesh: 1
 --- !u!1 &1595377645
 GameObject:
   m_ObjectHideFlags: 0
@@ -3133,7 +3782,7 @@ RectTransform:
   m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
   m_AnchorMin: {x: 0, y: 1}
   m_AnchorMax: {x: 0, y: 1}
-  m_AnchoredPosition: {x: 837.00006, y: -49}
+  m_AnchoredPosition: {x: 735, y: -49}
   m_SizeDelta: {x: 200.05469, y: 20}
   m_Pivot: {x: 0.5, y: 0.5}
 --- !u!114 &1595377647
@@ -3266,6 +3915,82 @@ CanvasRenderer:
   m_PrefabInstance: {fileID: 0}
   m_PrefabAsset: {fileID: 0}
   m_GameObject: {fileID: 1610742286}
+  m_CullTransparentMesh: 1
+--- !u!1 &1758862318
+GameObject:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  serializedVersion: 6
+  m_Component:
+  - component: {fileID: 1758862319}
+  - component: {fileID: 1758862321}
+  - component: {fileID: 1758862320}
+  m_Layer: 5
+  m_Name: Background
+  m_TagString: Untagged
+  m_Icon: {fileID: 0}
+  m_NavMeshLayer: 0
+  m_StaticEditorFlags: 0
+  m_IsActive: 1
+--- !u!224 &1758862319
+RectTransform:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 1758862318}
+  m_LocalRotation: {x: -0, y: -0, z: -0, w: 1}
+  m_LocalPosition: {x: 0, y: 0, z: 0}
+  m_LocalScale: {x: 1, y: 1, z: 1}
+  m_ConstrainProportionsScale: 0
+  m_Children:
+  - {fileID: 578703367}
+  m_Father: {fileID: 252198962}
+  m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
+  m_AnchorMin: {x: 0, y: 1}
+  m_AnchorMax: {x: 0, y: 1}
+  m_AnchoredPosition: {x: 30.9169, y: -10}
+  m_SizeDelta: {x: 61.8339, y: 20}
+  m_Pivot: {x: 0.5, y: 0.5}
+--- !u!114 &1758862320
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 1758862318}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: fe87c0e1cc204ed48ad3b37840f39efc, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: 
+  m_Material: {fileID: 0}
+  m_Color: {r: 1, g: 1, b: 1, a: 1}
+  m_RaycastTarget: 1
+  m_RaycastPadding: {x: 0, y: 0, z: 0, w: 0}
+  m_Maskable: 1
+  m_OnCullStateChanged:
+    m_PersistentCalls:
+      m_Calls: []
+  m_Sprite: {fileID: 21300000, guid: 9fd4a9656dd6f5440ab69b06cc178c57, type: 3}
+  m_Type: 0
+  m_PreserveAspect: 0
+  m_FillCenter: 1
+  m_FillMethod: 4
+  m_FillAmount: 1
+  m_FillClockwise: 1
+  m_FillOrigin: 0
+  m_UseSpriteMesh: 0
+  m_PixelsPerUnitMultiplier: 1
+--- !u!222 &1758862321
+CanvasRenderer:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 1758862318}
   m_CullTransparentMesh: 1
 --- !u!1 &1761556472
 GameObject:
@@ -3512,7 +4237,7 @@ RectTransform:
   m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
   m_AnchorMin: {x: 0, y: 1}
   m_AnchorMax: {x: 0, y: 1}
-  m_AnchoredPosition: {x: 837.00006, y: -199}
+  m_AnchoredPosition: {x: 736.0001, y: -199}
   m_SizeDelta: {x: 200.05469, y: 20}
   m_Pivot: {x: 0.5, y: 0.5}
 --- !u!114 &1801219975
@@ -3597,8 +4322,8 @@ RectTransform:
   m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
   m_AnchorMin: {x: 0, y: 1}
   m_AnchorMax: {x: 0, y: 1}
-  m_AnchoredPosition: {x: 89.95978, y: -9.999998}
-  m_SizeDelta: {x: 188.6442, y: 28.0536}
+  m_AnchoredPosition: {x: 110.71934, y: -9.999998}
+  m_SizeDelta: {x: 230.1633, y: 28.0536}
   m_Pivot: {x: 0.5, y: 0.5}
 --- !u!114 &1802670655
 MonoBehaviour:
@@ -3965,8 +4690,8 @@ MonoBehaviour:
   m_faceColor:
     serializedVersion: 2
     rgba: 4294967295
-  m_fontSize: 22.71
-  m_fontSizeBase: 22.71
+  m_fontSize: 16
+  m_fontSizeBase: 16
   m_fontWeight: 400
   m_enableAutoSizing: 0
   m_fontSizeMin: 18

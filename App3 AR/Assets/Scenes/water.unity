@@ -190,6 +190,81 @@ Transform:
   m_Children: []
   m_Father: {fileID: 0}
   m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
+--- !u!1 &46717692
+GameObject:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  serializedVersion: 6
+  m_Component:
+  - component: {fileID: 46717693}
+  - component: {fileID: 46717695}
+  - component: {fileID: 46717694}
+  m_Layer: 5
+  m_Name: Checkmark
+  m_TagString: Untagged
+  m_Icon: {fileID: 0}
+  m_NavMeshLayer: 0
+  m_StaticEditorFlags: 0
+  m_IsActive: 1
+--- !u!224 &46717693
+RectTransform:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 46717692}
+  m_LocalRotation: {x: -0, y: -0, z: -0, w: 1}
+  m_LocalPosition: {x: 0, y: 0, z: 0}
+  m_LocalScale: {x: 1, y: 1, z: 1}
+  m_ConstrainProportionsScale: 0
+  m_Children: []
+  m_Father: {fileID: 1965174789}
+  m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
+  m_AnchorMin: {x: 0.5, y: 0.5}
+  m_AnchorMax: {x: 0.5, y: 0.5}
+  m_AnchoredPosition: {x: 0, y: 0}
+  m_SizeDelta: {x: 20, y: 20}
+  m_Pivot: {x: 0.5, y: 0.5}
+--- !u!114 &46717694
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 46717692}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: fe87c0e1cc204ed48ad3b37840f39efc, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: 
+  m_Material: {fileID: 0}
+  m_Color: {r: 1, g: 1, b: 1, a: 0}
+  m_RaycastTarget: 1
+  m_RaycastPadding: {x: 0, y: 0, z: 0, w: 0}
+  m_Maskable: 1
+  m_OnCullStateChanged:
+    m_PersistentCalls:
+      m_Calls: []
+  m_Sprite: {fileID: 10901, guid: 0000000000000000f000000000000000, type: 0}
+  m_Type: 0
+  m_PreserveAspect: 0
+  m_FillCenter: 1
+  m_FillMethod: 4
+  m_FillAmount: 1
+  m_FillClockwise: 1
+  m_FillOrigin: 0
+  m_UseSpriteMesh: 0
+  m_PixelsPerUnitMultiplier: 1
+--- !u!222 &46717695
+CanvasRenderer:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 46717692}
+  m_CullTransparentMesh: 1
 --- !u!1 &158049980
 GameObject:
   m_ObjectHideFlags: 0
@@ -254,12 +329,202 @@ MonoBehaviour:
   nextButton: {fileID: 1416209620}
   nextButtonText: {fileID: 1416209617}
   moreinfoToggle: {fileID: 2002188121}
+  housemanipulation: {fileID: 1150403233}
+  moreinfo: {fileID: 1340087486}
+  backmenu: {fileID: 620584337}
   heatPumpDefaultMat: {fileID: -1297869518082289475, guid: 8d8472b5e1d54ea4a851533342848718, type: 3}
   radiatorDefaultMat: {fileID: -4518484804227798339, guid: bef741f8025ec6c49b4233a862f74c53, type: 3}
   bathtubDefaultMat: {fileID: 8007011736908305094, guid: 68c0a1a55e61eef43b526872a57285bf, type: 3}
   watertankDefaultMat: {fileID: 6353870245669521856, guid: a7fe7f7b12e859a47be9272c5c4b63ea, type: 3}
   shaderHologram: {fileID: 2100000, guid: 990a06ffeda43734e864d545330e132e, type: 2}
   typingSpeed: 1e-15
+  dialogues_EN:
+  - First, look for flat surfaces on your room, and wait for green surfaces to load
+    and show up on the screen. You can then tap in which surface you want to display
+    the experience.
+  - You can move, rotate and scale the model using touch gestures. When you're satisfied,
+    tap the Model Manipulation toggle to disable movement and lock the system in
+    place. You can turn manipulation back on later to reposition the model.
+  - This air-to-water system extracts heat from the outside air and transfers it
+    to water instead of air, supplying energy for household heating and hot water
+    needs. It uses refrigerant-based cycles to maintain performance even in cold
+    conditions.
+  - Air-to-water systems are highly efficient, especially when paired with underfloor
+    heating or low-temperature radiators, reducing reliance on fossil fuels. These
+    systems are an effective solution for decarbonizing residential heating.
+  - The water tank stores the thermal energy collected by the heat pump, ensuring
+    a steady supply of hot water. It helps buffer heat production and smooth demand
+    spikes.
+  - It allows for demand-based usage and enhances system efficiency by reducing the
+    need for continuous heating cycles. Well-insulated tanks also prevent energy
+    loss over time.
+  - Radiators transfer heat from hot water to the indoor air, warming the room in
+    a controlled manner. They distribute heat silently and evenly across the space.
+  - When used with a heat pump, radiators provide gentle, consistent heating while
+    reducing energy consumption. Lower operating temperatures also extend the system's
+    lifespan.
+  - The bathtub represents a typical domestic hot water application, demonstrating
+    everyday comfort enabled by efficient heat pump systems. It shows how clean energy
+    supports daily routines.
+  - Hot water generated from renewable energy sources like air-to-water heat pumps
+    reduces carbon emissions and operational costs. It also improves energy independence
+    for households.
+  - For more information regarding the air-to-water system, you can press the new
+    button to inspect a 2D graphic scheme of how the system works.
+  dialogues_PT:
+  - "Primeiro, procura por superf\xEDcies planas no teu quarto e aguarda que superf\xEDcies
+    verdes carreguem e apare\xE7am no ecr\xE3. Depois, podes tocar numa dessas superf\xEDcies
+    onde queres apresentar a experi\xEAncia."
+  - "Podes mover, rodar e redimensionar o modelo utilizando a tua m\xE3o. Quando
+    estiveres satisfeito, toca no bot\xE3o \u201CManipula\xE7\xE3o do Modelo\u201D
+    para desativar o movimento e fixar o sistema no lugar. Podes reativar a manipula\xE7\xE3o
+    mais tarde para reposicionar o modelo."
+  - "Este sistema ar-\xE1gua extrai calor do ar exterior e transfere-o para a \xE1gua,
+    em vez de para o ar, fornecendo energia para o aquecimento da casa e para as
+    necessidades de \xE1gua quente sanit\xE1ria. Utiliza ciclos \xE0 base de refrigerante
+    para manter o desempenho mesmo em condi\xE7\xF5es de frio."
+  - "Os sistemas ar-\xE1gua s\xE3o altamente eficientes, especialmente quando combinados
+    com aquecimento por piso radiante ou radiadores de baixa temperatura, reduzindo
+    a depend\xEAncia de combust\xEDveis f\xF3sseis. Estes sistemas representam uma
+    solu\xE7\xE3o eficaz para a descarboniza\xE7\xE3o do aquecimento residencial."
+  - "O dep\xF3sito de \xE1gua armazena a energia t\xE9rmica recolhida pela bomba
+    de calor, garantindo um fornecimento constante de \xE1gua quente. Ajuda a amortecer
+    a produ\xE7\xE3o de calor e a suavizar picos de procura."
+  - "Permite um uso baseado na procura e melhora a efici\xEAncia do sistema ao reduzir
+    a necessidade de ciclos de aquecimento cont\xEDnuos. Dep\xF3sitos bem isolados
+    tamb\xE9m evitam perdas de energia ao longo do tempo."
+  - "Os radiadores transferem o calor da \xE1gua quente para o ar interior, aquecendo
+    a divis\xE3o de forma controlada. Distribuem o calor de forma silenciosa e uniforme
+    por todo o espa\xE7o."
+  - "Quando utilizados com uma bomba de calor, os radiadores proporcionam um aquecimento
+    suave e constante, reduzindo o consumo de energia. As temperaturas de funcionamento
+    mais baixas tamb\xE9m prolongam a vida \xFAtil do sistema."
+  - "A banheira representa uma aplica\xE7\xE3o t\xEDpica de \xE1gua quente sanit\xE1ria,
+    demonstrando o conforto do dia a dia proporcionado por sistemas de bomba de calor
+    eficientes. Mostra como a energia limpa pode apoiar as rotinas di\xE1rias."
+  - "A \xE1gua quente gerada a partir de fontes de energia renov\xE1vel, como as
+    bombas de calor ar-\xE1gua, reduz as emiss\xF5es de carbono e os custos operacionais.
+    Tamb\xE9m melhora a independ\xEAncia energ\xE9tica das habita\xE7\xF5es."
+  - "Para mais informa\xE7\xF5es sobre o sistema ar-\xE1gua, podes pressionar o novo
+    bot\xE3o para visualizar um esquema gr\xE1fico 2D que mostra o funcionamento
+    do sistema."
+  dialogues_ES:
+  - "En primer lugar, busca superficies planas en tu habitaci\xF3n y espera a que
+    las superficies verdes se carguen y aparezcan en la pantalla. A continuaci\xF3n,
+    puedes tocar la superficie en la que deseas mostrar la experiencia."
+  - "Puede mover, girar y escalar el modelo utilizando gestos t\xE1ctiles. Cuando
+    est\xE9 satisfecho, pulse el bot\xF3n de manipulaci\xF3n del modelo para desactivar
+    el movimiento y bloquear el sistema en su posici\xF3n. Puede volver a activar
+    la manipulaci\xF3n m\xE1s tarde para cambiar la posici\xF3n del modelo."
+  - "Este sistema aire-agua extrae calor del aire exterior y lo transfiere al agua
+    en lugar de al aire, suministrando energ\xEDa para las necesidades dom\xE9sticas
+    de calefacci\xF3n y agua caliente. Utiliza ciclos basados en refrigerantes para
+    mantener el rendimiento incluso en condiciones de fr\xEDo."
+  - "Los sistemas aire-agua son muy eficientes, especialmente cuando se combinan
+    con calefacci\xF3n por suelo radiante o radiadores de baja temperatura, lo que
+    reduce la dependencia de los combustibles f\xF3siles. Estos sistemas son una
+    soluci\xF3n eficaz para descarbonizar la calefacci\xF3n residencial."
+  - "El dep\xF3sito de agua almacena la energ\xEDa t\xE9rmica recogida por la bomba
+    de calor, lo que garantiza un suministro constante de agua caliente. Ayuda a
+    amortiguar la producci\xF3n de calor y a suavizar los picos de demanda."
+  - "Permite un uso basado en la demanda y mejora la eficiencia del sistema al reducir
+    la necesidad de ciclos de calentamiento continuos. Los tanques bien aislados
+    tambi\xE9n evitan la p\xE9rdida de energ\xEDa con el tiempo."
+  - "Los radiadores transfieren el calor del agua caliente al aire interior, calentando
+    la habitaci\xF3n de forma controlada. Distribuyen el calor de forma silenciosa
+    y uniforme por todo el espacio."
+  - "Cuando se utilizan con una bomba de calor, los radiadores proporcionan una calefacci\xF3n
+    suave y constante, al tiempo que reducen el consumo de energ\xEDa. Las temperaturas
+    de funcionamiento m\xE1s bajas tambi\xE9n prolongan la vida \xFAtil del sistema."
+  - "La ba\xF1era representa una aplicaci\xF3n t\xEDpica de agua caliente dom\xE9stica,
+    demostrando la comodidad cotidiana que ofrecen los sistemas de bomba de calor
+    eficientes. Muestra c\xF3mo la energ\xEDa limpia respalda las rutinas diarias"
+  - "El agua caliente generada a partir de fuentes de energ\xEDa renovables, como
+    las bombas de calor aire-agua, reduce las emisiones de carbono y los costes operativos.
+    Tambi\xE9n mejora la independencia energ\xE9tica de los hogares."
+  - "Para obtener m\xE1s informaci\xF3n sobre el sistema aire-agua, puede pulsar
+    el nuevo bot\xF3n para ver un esquema gr\xE1fico en 2D del funcionamiento del
+    sistema."
+  dialogues_DE:
+  - "Suchen Sie zun\xE4chst nach ebenen Fl\xE4chen in Ihrem Raum. Warten Sie, bis
+    gr\xFCne Fl\xE4chen geladen werden und auf dem Bildschirm erscheinen. Tippen
+    Sie anschlie\xDFend auf die Fl\xE4che, auf der das AR-Modell angezeigt werden
+    soll."
+  - "Sie k\xF6nnen das Modell mit Touch-Gesten bewegen, drehen und skalieren. Wenn
+    Sie zufrieden sind, tippen Sie auf den Umschalter f\xFCr die Modellmanipulation,
+    um die Bewegung zu deaktivieren und das System zu fixieren. Sie k\xF6nnen die
+    Manipulation sp\xE4ter wieder aktivieren, um das Modell neu zu positionieren."
+  - "Dieses Luft-Wasser-System entzieht der Au\xDFenluft W\xE4rme und \xFCbertr\xE4gt
+    sie auf Wasser statt auf Luft, um den Haushalt mit Heizenergie und Warmwasser
+    zu versorgen. Es arbeitet mit K\xE4ltemittelkreisl\xE4ufen, die auch bei niedrigen
+    Temperaturen eine zuverl\xE4ssige Leistung gew\xE4hrleisten."
+  - "Luft-Wasser-Systeme sind besonders effizient, vor allem in Kombination mit Fu\xDFbodenheizungen
+    oder Niedertemperaturheizk\xF6rpern, und verringern die Abh\xE4ngigkeit von fossilen
+    Brennstoffen. Sie stellen eine effektive L\xF6sung zur Dekarbonisierung der Wohnraumheizung
+    dar."
+  - "Der Warmwasserspeicher speichert die von der W\xE4rmepumpe gewonnene thermische
+    Energie und sorgt f\xFCr eine konstante Versorgung mit Warmwasser. Er puffert
+    die W\xE4rmeerzeugung und gleicht Spitzen im Bedarf aus."
+  - "Er erm\xF6glicht eine bedarfsgerechte Nutzung und erh\xF6ht die Systemeffizienz,
+    da kontinuierliche Heizzyklen reduziert werden. Gut isolierte Speicher verhindern
+    zudem langfristig Energieverluste."
+  - "Heizk\xF6rper \xFCbertragen W\xE4rme vom hei\xDFen Wasser an die Raumluft und
+    erw\xE4rmen den Raum kontrolliert. Sie verteilen die W\xE4rme leise und gleichm\xE4\xDFig
+    im Raum."
+  - "In Kombination mit einer W\xE4rmepumpe sorgen Heizk\xF6rper f\xFCr sanfte, gleichm\xE4\xDFige
+    W\xE4rme bei geringerem Energieverbrauch. Niedrigere Betriebstemperaturen verl\xE4ngern
+    zudem die Lebensdauer des Systems."
+  - "Die Badewanne stellt eine typische Anwendung von Warmwasser im Haushalt dar
+    und zeigt den allt\xE4glichen Komfort, der durch effiziente W\xE4rmepumpensysteme
+    erm\xF6glicht wird. Sie veranschaulicht, wie saubere Energie den Alltag unterst\xFCtzt."
+  - "Warmwasser aus erneuerbaren Energiequellen wie Luft-Wasser-W\xE4rmepumpen reduziert
+    CO\u2082-Emissionen und Betriebskosten und erh\xF6ht die Energieunabh\xE4ngigkeit
+    von Haushalten."
+  - "F\xFCr weitere Informationen zum Luft-Wasser-System k\xF6nnen Sie die neue Schaltfl\xE4che
+    dr\xFCcken, um ein 2D-Diagramm zu sehen, das den Aufbau und die Funktionsweise
+    des Systems erkl\xE4rt."
+  dialogues_SK:
+  - "Najsk\xF4r vyh\u013Eadajte rovn\xE9 plochy v miestnosti a po\u010Dkajte, k\xFDm
+    sa na obrazovke na\u010D\xEDtaj\xFA a zobrazia zelen\xE9 plochy. Potom dotykom
+    ozna\u010Dte povrch, na ktorom chcete zobrazi\u0165 realitu."
+  - "Model m\xF4\u017Eete pres\xFAva\u0165, ot\xE1\u010Da\u0165 a \u0161k\xE1lova\u0165
+    pomocou dotykov\xFDch gest. Po dokon\u010Den\xED \xFAprav, kliknite na prep\xEDna\u010D
+    \u201CManipul\xE1cia s modelom\u201D, \u010D\xEDm deaktivujete pohyb a uzamknete
+    syst\xE9m na mieste. Manipul\xE1ciu m\xF4\u017Eete nesk\xF4r op\xE4\u0165 zapn\xFA\u0165
+    na pres\xFAvanie modelu."
+  - "Syst\xE9m vzduch-voda odober\xE1 teplo z vonkaj\u0161ieho vzduchu a odovzd\xE1va
+    ho do vody namiesto vzduchu, \u010D\xEDm dod\xE1va energiu na ohrev teplej vody
+    a vykurovanie dom\xE1cnosti. Vyu\u017E\xEDva cykly na b\xE1ze chladiva na udr\u017Eanie
+    v\xFDkonu aj v chladn\xFDch podmienkach."
+  - "Syst\xE9my vzduch-voda s\xFA vysoko efekt\xEDvne, najm\xE4 v kombin\xE1cii s
+    podlahov\xFDm k\xFAren\xEDm alebo n\xEDzkoteplotn\xFDmi radi\xE1tormi, \u010D\xEDm
+    zni\u017Euj\xFA z\xE1vislos\u0165 od fos\xEDlnych pal\xEDv. Tieto syst\xE9my
+    s\xFA efekt\xEDvnym rie\u0161en\xEDm pre dekarboniz\xE1ciu vykurovania v dom\xE1cnostiach."
+  - "Akumula\u010Dn\xFD z\xE1sobn\xEDk vody uklad\xE1 tepeln\xFA energiu zachyten\xFA
+    tepeln\xFDm \u010Derpadlom, \u010D\xEDm zabezpe\u010Duje stabiln\xFA dod\xE1vku
+    teplej vody. Pom\xE1ha vyrovn\xE1va\u0165 produkciu tepla a \u0161pi\u010Dky
+    v dopyte."
+  - "Umo\u017E\u0148uje reagova\u0165 na dopyt a zvy\u0161uje efekt\xEDvnos\u0165
+    syst\xE9mu t\xFDm, \u017Ee zni\u017Euje potrebu nepretr\u017Eit\xFDch vykurovac\xEDch
+    cyklov. Dobre izolovan\xE9 n\xE1dr\u017Ee tie\u017E zabra\u0148uj\xFA priebe\u017Enej
+    strate energie."
+  - "Radi\xE1tory odovzd\xE1vaj\xFA teplo z hor\xFAcej vody do vzduchu v interi\xE9ri
+    a kontrolovan\xFDm sp\xF4sobom ohrievaj\xFA miestnos\u0165. Ticho a rovnomerne
+    rozv\xE1dzaj\xFA teplo po celom priestore."
+  - "V kombin\xE1cii s tepeln\xFDm \u010Derpadlom radi\xE1tory poskytuj\xFA mierne
+    a rovnomern\xE9 vykurovanie, pri\u010Dom z\xE1rove\u0148 zni\u017Euj\xFA spotrebu
+    energie. Ni\u017E\u0161ie prev\xE1dzkov\xE9 teploty tie\u017E predl\u017Euj\xFA
+    \u017Eivotnos\u0165 syst\xE9mu."
+  - "K\xFApe\u013E vo vani predstavuje typick\xE9 dom\xE1ce vyu\u017Eitie teplej
+    vody a demon\u0161truje ka\u017Edodenn\xFD komfort, ktor\xFD poskytuj\xFA efekt\xEDvne
+    tepeln\xE9 \u010Derpadl\xE1. Ukazuje to, ako \u010Dist\xE1 energia podporuje
+    ka\u017Edodenn\xE9 \u010Dinnosti."
+  - "Tepl\xE1 voda vyroben\xE1 z obnovite\u013En\xFDch zdrojov energie, ako s\xFA
+    tepeln\xE9 \u010Derpadl\xE1 vzduch-voda, zni\u017Euje emisie uhl\xEDka a prev\xE1dzkov\xE9
+    n\xE1klady. Zvy\u0161uje tie\u017E energetick\xFA nez\xE1vislos\u0165 dom\xE1cnost\xED."
+  - "Pre viac inform\xE1ci\xED o syst\xE9me vzduch-voda m\xF4\u017Eete stla\u010Di\u0165
+    nov\xE9 tla\u010Didlo a prezrie\u0165 si 2D grafick\xFA sch\xE9mu fungovania
+    syst\xE9mu."
   dialogues:
   - First, look for flat surfaces on your room, and wait for green surfaces to load
     and show up on the screen. You can then tap in which surface you want to display
@@ -366,7 +631,7 @@ RectTransform:
   m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
   m_AnchorMin: {x: 0, y: 1}
   m_AnchorMax: {x: 0, y: 1}
-  m_AnchoredPosition: {x: 730.6603, y: -236.24097}
+  m_AnchoredPosition: {x: 630, y: -236.24097}
   m_SizeDelta: {x: 438.3922, y: 304.9804}
   m_Pivot: {x: 0.5, y: 0.5}
 --- !u!1 &339795279
@@ -506,6 +771,143 @@ CanvasRenderer:
   m_PrefabAsset: {fileID: 0}
   m_GameObject: {fileID: 355000435}
   m_CullTransparentMesh: 1
+--- !u!1 &365709033
+GameObject:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  serializedVersion: 6
+  m_Component:
+  - component: {fileID: 365709034}
+  - component: {fileID: 365709036}
+  - component: {fileID: 365709035}
+  m_Layer: 5
+  m_Name: Label
+  m_TagString: Untagged
+  m_Icon: {fileID: 0}
+  m_NavMeshLayer: 0
+  m_StaticEditorFlags: 0
+  m_IsActive: 1
+--- !u!224 &365709034
+RectTransform:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 365709033}
+  m_LocalRotation: {x: -0, y: -0, z: -0, w: 1}
+  m_LocalPosition: {x: 0, y: 0, z: 0}
+  m_LocalScale: {x: 1, y: 0.76667, z: 1}
+  m_ConstrainProportionsScale: 0
+  m_Children: []
+  m_Father: {fileID: 1525967283}
+  m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
+  m_AnchorMin: {x: 0, y: 0}
+  m_AnchorMax: {x: 1, y: 1}
+  m_AnchoredPosition: {x: 33.6, y: 0.1000061}
+  m_SizeDelta: {x: -66.834, y: -3}
+  m_Pivot: {x: 0.5, y: 0.5}
+--- !u!114 &365709035
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 365709033}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: f4688fdb7df04437aeb418b961361dc5, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: 
+  m_Material: {fileID: 0}
+  m_Color: {r: 1, g: 1, b: 1, a: 1}
+  m_RaycastTarget: 1
+  m_RaycastPadding: {x: 0, y: 0, z: 0, w: 0}
+  m_Maskable: 1
+  m_OnCullStateChanged:
+    m_PersistentCalls:
+      m_Calls: []
+  m_text: 'Play Narrator Explanation
+
+'
+  m_isRightToLeft: 0
+  m_fontAsset: {fileID: 11400000, guid: 8f586378b4e144a9851e7b34d9b748ee, type: 2}
+  m_sharedMaterial: {fileID: 2180264, guid: 8f586378b4e144a9851e7b34d9b748ee, type: 2}
+  m_fontSharedMaterials:
+  - {fileID: 2180264, guid: 8f586378b4e144a9851e7b34d9b748ee, type: 2}
+  m_fontMaterial: {fileID: 0}
+  m_fontMaterials: []
+  m_fontColor32:
+    serializedVersion: 2
+    rgba: 4294967295
+  m_fontColor: {r: 1, g: 1, b: 1, a: 1}
+  m_enableVertexGradient: 0
+  m_colorMode: 3
+  m_fontColorGradient:
+    topLeft: {r: 1, g: 1, b: 1, a: 1}
+    topRight: {r: 1, g: 1, b: 1, a: 1}
+    bottomLeft: {r: 1, g: 1, b: 1, a: 1}
+    bottomRight: {r: 1, g: 1, b: 1, a: 1}
+  m_fontColorGradientPreset: {fileID: 0}
+  m_spriteAsset: {fileID: 0}
+  m_tintAllSprites: 0
+  m_StyleSheet: {fileID: 0}
+  m_TextStyleHashCode: -1183493901
+  m_overrideHtmlColors: 0
+  m_faceColor:
+    serializedVersion: 2
+    rgba: 4294967295
+  m_fontSize: 10
+  m_fontSizeBase: 10
+  m_fontWeight: 400
+  m_enableAutoSizing: 0
+  m_fontSizeMin: 18
+  m_fontSizeMax: 72
+  m_fontStyle: 1
+  m_HorizontalAlignment: 1
+  m_VerticalAlignment: 256
+  m_textAlignment: 65535
+  m_characterSpacing: 0
+  m_wordSpacing: 0
+  m_lineSpacing: 0
+  m_lineSpacingMax: 0
+  m_paragraphSpacing: 0
+  m_charWidthMaxAdj: 0
+  m_enableWordWrapping: 1
+  m_wordWrappingRatios: 0.4
+  m_overflowMode: 0
+  m_linkedTextComponent: {fileID: 0}
+  parentLinkedComponent: {fileID: 0}
+  m_enableKerning: 1
+  m_enableExtraPadding: 0
+  checkPaddingRequired: 0
+  m_isRichText: 1
+  m_parseCtrlCharacters: 1
+  m_isOrthographic: 1
+  m_isCullingEnabled: 0
+  m_horizontalMapping: 0
+  m_verticalMapping: 0
+  m_uvLineOffset: 0
+  m_geometrySortingOrder: 0
+  m_IsTextObjectScaleStatic: 0
+  m_VertexBufferAutoSizeReduction: 0
+  m_useMaxVisibleDescender: 1
+  m_pageToDisplay: 1
+  m_margin: {x: 0, y: 0, z: 0, w: 0}
+  m_isUsingLegacyAnimationComponent: 0
+  m_isVolumetricText: 0
+  m_hasFontAssetChanged: 0
+  m_baseMaterial: {fileID: 0}
+  m_maskOffset: {x: 0, y: 0, z: 0, w: 0}
+--- !u!222 &365709036
+CanvasRenderer:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 365709033}
+  m_CullTransparentMesh: 1
 --- !u!1 &535260538
 GameObject:
   m_ObjectHideFlags: 0
@@ -637,8 +1039,8 @@ MonoBehaviour:
   m_faceColor:
     serializedVersion: 2
     rgba: 4294967295
-  m_fontSize: 11.12
-  m_fontSizeBase: 11.12
+  m_fontSize: 10
+  m_fontSizeBase: 10
   m_fontWeight: 400
   m_enableAutoSizing: 0
   m_fontSizeMin: 18
@@ -839,7 +1241,7 @@ RectTransform:
   m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
   m_AnchorMin: {x: 0, y: 1}
   m_AnchorMax: {x: 0, y: 1}
-  m_AnchoredPosition: {x: 839, y: -49}
+  m_AnchoredPosition: {x: 740, y: -49}
   m_SizeDelta: {x: 200.05469, y: 20}
   m_Pivot: {x: 0.5, y: 0.5}
 --- !u!114 &743752172
@@ -898,6 +1300,81 @@ MonoBehaviour:
           m_StringArgument: choose
           m_BoolArgument: 0
         m_CallState: 2
+--- !u!1 &771267050
+GameObject:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  serializedVersion: 6
+  m_Component:
+  - component: {fileID: 771267051}
+  - component: {fileID: 771267053}
+  - component: {fileID: 771267052}
+  m_Layer: 5
+  m_Name: Panel
+  m_TagString: Untagged
+  m_Icon: {fileID: 0}
+  m_NavMeshLayer: 0
+  m_StaticEditorFlags: 0
+  m_IsActive: 1
+--- !u!224 &771267051
+RectTransform:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 771267050}
+  m_LocalRotation: {x: 0, y: 0, z: 0, w: 1}
+  m_LocalPosition: {x: 0, y: 0, z: 0}
+  m_LocalScale: {x: 1, y: 1, z: 1}
+  m_ConstrainProportionsScale: 0
+  m_Children: []
+  m_Father: {fileID: 1525967283}
+  m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
+  m_AnchorMin: {x: 0, y: 1}
+  m_AnchorMax: {x: 0, y: 1}
+  m_AnchoredPosition: {x: 128.66782, y: -9.999998}
+  m_SizeDelta: {x: 266.0603, y: 28.0536}
+  m_Pivot: {x: 0.5, y: 0.5}
+--- !u!114 &771267052
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 771267050}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: fe87c0e1cc204ed48ad3b37840f39efc, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: 
+  m_Material: {fileID: 0}
+  m_Color: {r: 1, g: 1, b: 1, a: 0.6039216}
+  m_RaycastTarget: 1
+  m_RaycastPadding: {x: 0, y: 0, z: 0, w: 0}
+  m_Maskable: 1
+  m_OnCullStateChanged:
+    m_PersistentCalls:
+      m_Calls: []
+  m_Sprite: {fileID: 21300000, guid: 538d74e6d602e9d4a953ae8fcd839da5, type: 3}
+  m_Type: 0
+  m_PreserveAspect: 0
+  m_FillCenter: 1
+  m_FillMethod: 4
+  m_FillAmount: 1
+  m_FillClockwise: 1
+  m_FillOrigin: 0
+  m_UseSpriteMesh: 0
+  m_PixelsPerUnitMultiplier: 1
+--- !u!222 &771267053
+CanvasRenderer:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 771267050}
+  m_CullTransparentMesh: 1
 --- !u!1 &790095827
 GameObject:
   m_ObjectHideFlags: 0
@@ -1541,16 +2018,16 @@ RectTransform:
   m_GameObject: {fileID: 1010581418}
   m_LocalRotation: {x: -0, y: -0, z: -0, w: 1}
   m_LocalPosition: {x: 0, y: 0, z: 0}
-  m_LocalScale: {x: 0.90572, y: 0.90572, z: 0.90572}
+  m_LocalScale: {x: 0.8096593, y: 0.8096593, z: 0.8096593}
   m_ConstrainProportionsScale: 0
   m_Children:
   - {fileID: 1664461551}
   - {fileID: 1416209619}
   m_Father: {fileID: 1242831002}
   m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
-  m_AnchorMin: {x: 0, y: 1}
-  m_AnchorMax: {x: 0, y: 1}
-  m_AnchoredPosition: {x: 478, y: -477.3}
+  m_AnchorMin: {x: 0.5, y: 1}
+  m_AnchorMax: {x: 0.5, y: 1}
+  m_AnchoredPosition: {x: -1, y: -479.65}
   m_SizeDelta: {x: 1041.694, y: 144.3343}
   m_Pivot: {x: 0.5, y: 0.5}
 --- !u!114 &1010581420
@@ -1836,8 +2313,8 @@ MonoBehaviour:
   m_faceColor:
     serializedVersion: 2
     rgba: 4294967295
-  m_fontSize: 13.6
-  m_fontSizeBase: 13.6
+  m_fontSize: 10
+  m_fontSizeBase: 10
   m_fontWeight: 400
   m_enableAutoSizing: 0
   m_fontSizeMin: 18
@@ -1913,6 +2390,7 @@ RectTransform:
   - {fileID: 2002188123}
   - {fileID: 1010581419}
   - {fileID: 1776337165}
+  - {fileID: 1525967283}
   - {fileID: 743752171}
   m_Father: {fileID: 0}
   m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
@@ -2299,6 +2777,221 @@ MonoBehaviour:
   m_OnClick:
     m_PersistentCalls:
       m_Calls: []
+--- !u!1 &1525967282
+GameObject:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  serializedVersion: 6
+  m_Component:
+  - component: {fileID: 1525967283}
+  - component: {fileID: 1525967285}
+  - component: {fileID: 1525967284}
+  - component: {fileID: 1525967286}
+  m_Layer: 5
+  m_Name: Narrator Button
+  m_TagString: Untagged
+  m_Icon: {fileID: 0}
+  m_NavMeshLayer: 0
+  m_StaticEditorFlags: 0
+  m_IsActive: 1
+--- !u!224 &1525967283
+RectTransform:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 1525967282}
+  m_LocalRotation: {x: 0, y: 0, z: 0, w: 1}
+  m_LocalPosition: {x: 0, y: 0, z: 0}
+  m_LocalScale: {x: 1.0514872, y: 2.1642761, z: 1.0514872}
+  m_ConstrainProportionsScale: 0
+  m_Children:
+  - {fileID: 771267051}
+  - {fileID: 1965174789}
+  - {fileID: 365709034}
+  m_Father: {fileID: 1242831002}
+  m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
+  m_AnchorMin: {x: 0, y: 1}
+  m_AnchorMax: {x: 0, y: 1}
+  m_AnchoredPosition: {x: 147, y: -112}
+  m_SizeDelta: {x: 256.5465, y: 20}
+  m_Pivot: {x: 0.5, y: 0.5}
+--- !u!114 &1525967284
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 1525967282}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 0313c430b5bcf1c4ba4b5265d7488715, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: 
+  audioEN: {fileID: 8300000, guid: f11db359eb0e461409dadc96057c9f9d, type: 3}
+  audioPT: {fileID: 8300000, guid: 09a5e83af782449428291952da96502f, type: 3}
+  audioES: {fileID: 8300000, guid: 437f0a57240cd254da7e7a4b9bc9ca5c, type: 3}
+  audioDE: {fileID: 8300000, guid: 6e6a54e09a0525949b711515f3d0b812, type: 3}
+  audioSK: {fileID: 8300000, guid: 031ce1805d898d34ab26bf0198b731e8, type: 3}
+  narratorButtonText: {fileID: 365709035}
+--- !u!114 &1525967285
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 1525967282}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 9085046f02f69544eb97fd06b6048fe2, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: 
+  m_Navigation:
+    m_Mode: 3
+    m_WrapAround: 0
+    m_SelectOnUp: {fileID: 0}
+    m_SelectOnDown: {fileID: 0}
+    m_SelectOnLeft: {fileID: 0}
+    m_SelectOnRight: {fileID: 0}
+  m_Transition: 0
+  m_Colors:
+    m_NormalColor: {r: 1, g: 0.9104482, b: 0, a: 1}
+    m_HighlightedColor: {r: 0, g: 0.15657902, b: 1, a: 1}
+    m_PressedColor: {r: 1, g: 0, b: 0.78853893, a: 1}
+    m_SelectedColor: {r: 0, g: 1, b: 0.116413355, a: 1}
+    m_DisabledColor: {r: 1, g: 0, b: 0.0034427643, a: 0.5019608}
+    m_ColorMultiplier: 1
+    m_FadeDuration: 0.1
+  m_SpriteState:
+    m_HighlightedSprite: {fileID: 0}
+    m_PressedSprite: {fileID: 0}
+    m_SelectedSprite: {fileID: 0}
+    m_DisabledSprite: {fileID: 21300000, guid: f646b49cb6094e645b3e11db36b4707a, type: 3}
+  m_AnimationTriggers:
+    m_NormalTrigger: Normal
+    m_HighlightedTrigger: Highlighted
+    m_PressedTrigger: Pressed
+    m_SelectedTrigger: Selected
+    m_DisabledTrigger: Disabled
+  m_Interactable: 1
+  m_TargetGraphic: {fileID: 1965174790}
+  toggleTransition: 1
+  graphic: {fileID: 46717694}
+  m_Group: {fileID: 0}
+  onValueChanged:
+    m_PersistentCalls:
+      m_Calls:
+      - m_Target: {fileID: 1525967284}
+        m_TargetAssemblyTypeName: NarratorAudio, Assembly-CSharp
+        m_MethodName: ToggleNarration
+        m_Mode: 1
+        m_Arguments:
+          m_ObjectArgument: {fileID: 0}
+          m_ObjectArgumentAssemblyTypeName: UnityEngine.Object, UnityEngine
+          m_IntArgument: 0
+          m_FloatArgument: 0
+          m_StringArgument: 
+          m_BoolArgument: 0
+        m_CallState: 2
+  m_IsOn: 1
+--- !u!82 &1525967286
+AudioSource:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 1525967282}
+  m_Enabled: 1
+  serializedVersion: 4
+  OutputAudioMixerGroup: {fileID: 0}
+  m_audioClip: {fileID: 0}
+  m_PlayOnAwake: 1
+  m_Volume: 1
+  m_Pitch: 1
+  Loop: 0
+  Mute: 0
+  Spatialize: 0
+  SpatializePostEffects: 0
+  Priority: 128
+  DopplerLevel: 1
+  MinDistance: 1
+  MaxDistance: 500
+  Pan2D: 0
+  rolloffMode: 0
+  BypassEffects: 0
+  BypassListenerEffects: 0
+  BypassReverbZones: 0
+  rolloffCustomCurve:
+    serializedVersion: 2
+    m_Curve:
+    - serializedVersion: 3
+      time: 0
+      value: 1
+      inSlope: 0
+      outSlope: 0
+      tangentMode: 0
+      weightedMode: 0
+      inWeight: 0.33333334
+      outWeight: 0.33333334
+    - serializedVersion: 3
+      time: 1
+      value: 0
+      inSlope: 0
+      outSlope: 0
+      tangentMode: 0
+      weightedMode: 0
+      inWeight: 0.33333334
+      outWeight: 0.33333334
+    m_PreInfinity: 2
+    m_PostInfinity: 2
+    m_RotationOrder: 4
+  panLevelCustomCurve:
+    serializedVersion: 2
+    m_Curve:
+    - serializedVersion: 3
+      time: 0
+      value: 0
+      inSlope: 0
+      outSlope: 0
+      tangentMode: 0
+      weightedMode: 0
+      inWeight: 0.33333334
+      outWeight: 0.33333334
+    m_PreInfinity: 2
+    m_PostInfinity: 2
+    m_RotationOrder: 4
+  spreadCustomCurve:
+    serializedVersion: 2
+    m_Curve:
+    - serializedVersion: 3
+      time: 0
+      value: 0
+      inSlope: 0
+      outSlope: 0
+      tangentMode: 0
+      weightedMode: 0
+      inWeight: 0.33333334
+      outWeight: 0.33333334
+    m_PreInfinity: 2
+    m_PostInfinity: 2
+    m_RotationOrder: 4
+  reverbZoneMixCustomCurve:
+    serializedVersion: 2
+    m_Curve:
+    - serializedVersion: 3
+      time: 0
+      value: 1
+      inSlope: 0
+      outSlope: 0
+      tangentMode: 0
+      weightedMode: 0
+      inWeight: 0.33333334
+      outWeight: 0.33333334
+    m_PreInfinity: 2
+    m_PostInfinity: 2
+    m_RotationOrder: 4
 --- !u!1 &1537115130
 GameObject:
   m_ObjectHideFlags: 0
@@ -2618,8 +3311,8 @@ MonoBehaviour:
   m_faceColor:
     serializedVersion: 2
     rgba: 4294967295
-  m_fontSize: 30
-  m_fontSizeBase: 30
+  m_fontSize: 22
+  m_fontSizeBase: 22
   m_fontWeight: 400
   m_enableAutoSizing: 0
   m_fontSizeMin: 18
@@ -2791,9 +3484,85 @@ RectTransform:
   m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
   m_AnchorMin: {x: 0, y: 1}
   m_AnchorMax: {x: 0, y: 1}
-  m_AnchoredPosition: {x: 165, y: -46}
+  m_AnchoredPosition: {x: 147, y: -46}
   m_SizeDelta: {x: 256.5465, y: 20}
   m_Pivot: {x: 0.5, y: 0.5}
+--- !u!1 &1965174788
+GameObject:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  serializedVersion: 6
+  m_Component:
+  - component: {fileID: 1965174789}
+  - component: {fileID: 1965174791}
+  - component: {fileID: 1965174790}
+  m_Layer: 5
+  m_Name: Background
+  m_TagString: Untagged
+  m_Icon: {fileID: 0}
+  m_NavMeshLayer: 0
+  m_StaticEditorFlags: 0
+  m_IsActive: 1
+--- !u!224 &1965174789
+RectTransform:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 1965174788}
+  m_LocalRotation: {x: -0, y: -0, z: -0, w: 1}
+  m_LocalPosition: {x: 0, y: 0, z: 0}
+  m_LocalScale: {x: 1, y: 1, z: 1}
+  m_ConstrainProportionsScale: 0
+  m_Children:
+  - {fileID: 46717693}
+  m_Father: {fileID: 1525967283}
+  m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
+  m_AnchorMin: {x: 0, y: 1}
+  m_AnchorMax: {x: 0, y: 1}
+  m_AnchoredPosition: {x: 30.9169, y: -10}
+  m_SizeDelta: {x: 61.8339, y: 20}
+  m_Pivot: {x: 0.5, y: 0.5}
+--- !u!114 &1965174790
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 1965174788}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: fe87c0e1cc204ed48ad3b37840f39efc, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: 
+  m_Material: {fileID: 0}
+  m_Color: {r: 1, g: 1, b: 1, a: 1}
+  m_RaycastTarget: 1
+  m_RaycastPadding: {x: 0, y: 0, z: 0, w: 0}
+  m_Maskable: 1
+  m_OnCullStateChanged:
+    m_PersistentCalls:
+      m_Calls: []
+  m_Sprite: {fileID: 21300000, guid: 9fd4a9656dd6f5440ab69b06cc178c57, type: 3}
+  m_Type: 0
+  m_PreserveAspect: 0
+  m_FillCenter: 1
+  m_FillMethod: 4
+  m_FillAmount: 1
+  m_FillClockwise: 1
+  m_FillOrigin: 0
+  m_UseSpriteMesh: 0
+  m_PixelsPerUnitMultiplier: 1
+--- !u!222 &1965174791
+CanvasRenderer:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 1965174788}
+  m_CullTransparentMesh: 1
 --- !u!1 &2002188121
 GameObject:
   m_ObjectHideFlags: 0
@@ -2890,7 +3659,7 @@ RectTransform:
   m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
   m_AnchorMin: {x: 0, y: 1}
   m_AnchorMax: {x: 0, y: 1}
-  m_AnchoredPosition: {x: 460, y: -46}
+  m_AnchoredPosition: {x: 439, y: -46}
   m_SizeDelta: {x: 256.5465, y: 20}
   m_Pivot: {x: 0.5, y: 0.5}
 --- !u!1 &2039505022

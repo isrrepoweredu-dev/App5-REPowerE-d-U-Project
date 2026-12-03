@@ -1,4 +1,4 @@
-using System.Collections;
+﻿using System.Collections;
 using System.Collections.Generic;
 using TMPro;
 using Unity.VisualScripting;
@@ -12,6 +12,12 @@ public class DialogueManager : MonoBehaviour
     public TextMeshProUGUI dialogueText; // Changed to TMP
     public Button nextButton;
     public TextMeshProUGUI nextButtonText; // Changed to TMP
+    public TextMeshProUGUI housemanipulation;
+    public TextMeshProUGUI backmenu;
+    public TextMeshProUGUI coldWeather;
+    public TextMeshProUGUI hotWeather;
+    public TextMeshProUGUI representative;
+    public TextMeshProUGUI thermostatInfo;
 
     [Header("Materials")]
     public Material heatPumpDefaultMat;
@@ -29,6 +35,21 @@ public class DialogueManager : MonoBehaviour
 
     [Header("Dialogue Content")]
     [TextArea(3, 10)]
+    public string[] dialogues_EN;
+
+    [TextArea(3, 10)]
+    public string[] dialogues_PT;
+
+    [TextArea(3, 10)]
+    public string[] dialogues_ES;
+
+    [TextArea(3, 10)]
+    public string[] dialogues_DE;
+
+    [TextArea(3, 10)]
+    public string[] dialogues_SK;
+
+    [TextArea(3, 10)]
     public string[] dialogues; // Set this in the Inspector
 
     private int currentDialogueIndex = 0;
@@ -43,10 +64,85 @@ public class DialogueManager : MonoBehaviour
         if (nextButton != null)
         {
             nextButton.onClick.AddListener(NextDialogue);
+            switch (Language.Current)
+            {
+                case "PT": nextButtonText.text = "Seguinte"; break;
+                case "ES": nextButtonText.text = "Siguiente"; break;
+                case "DE": nextButtonText.text = "Weiter"; break;
+                case "SK": nextButtonText.text = "Ďalej"; break;
+                default: nextButtonText.text = "Next"; break;
+            }
         }
 
+        switch (Language.Current)
+        {
+            case "PT": housemanipulation.text = "Manipulação da Casa"; break;
+            case "ES": housemanipulation.text = "Alternar manipulación del modelo"; break;
+            case "DE": housemanipulation.text = "Steuerung umschalten"; break;
+            case "SK": housemanipulation.text = "Manipulácia s modelom"; break;
+            default: housemanipulation.text = "Model Manipulation Toggle"; break;
+        }
+
+        switch (Language.Current)
+        {
+            case "PT": coldWeather.text = "Tempo Frio"; break;
+            case "ES": coldWeather.text = "Clima frío"; break;
+            case "DE": coldWeather.text = "Kaltes Wetter"; break;
+            case "SK": coldWeather.text = "Chladné počasie"; break;
+            default: coldWeather.text = "Cold Weather"; break;
+        }
+
+        switch (Language.Current)
+        {
+            case "PT": hotWeather.text = "Tempo Quente"; break;
+            case "ES": hotWeather.text = "Clima cálido"; break;
+            case "DE": hotWeather.text = "Warmes Wetter"; break;
+            case "SK": hotWeather.text = "Horúce počasie"; break;
+            default: hotWeather.text = "Hot Weather"; break;
+        }
+
+        switch (Language.Current)
+        {
+            case "PT": thermostatInfo.text = "Informações do Termóstato"; break;
+            case "ES": thermostatInfo.text = "Información sobre el termostato"; break;
+            case "DE": thermostatInfo.text = "Thermostat-Informationen"; break;
+            case "SK": thermostatInfo.text = "Informácie o termostate"; break;
+            default: thermostatInfo.text = "Thermostat Info"; break;
+        }
+
+        switch (Language.Current)
+        {
+            case "PT": representative.text = "Esta é uma tabela representativa de uma poupança real de energia num escritório de equipa, que demonstra o valor positivo da instalação de um termóstato inteligente."; break;
+            case "ES": representative.text = "Esta es una tabla representativa del ahorro energético real en una oficina colectiva, que muestra el valor positivo de instalar un termostato inteligente."; break;
+            case "DE": representative.text = "Dies ist eine beispielhafte Tabelle zu den tatsächlichen Energieeinsparungen in einem Team-Büro, die den Nutzen der Installation eines smarten Thermostats verdeutlicht."; break;
+            case "SK": representative.text = "Toto je reprezentatívna tabuľka skutočnej úspory energie v kancelárii, ktorá ukazuje pozitívny prínos inštalácie inteligentného termostatu."; break;
+            default: representative.text = "This is a representative table of a real energy saving in a team office, that shows the positive value of installing a smart thermostat."; break;
+        }
+
+        switch (Language.Current)
+        {
+            case "PT": backmenu.text = "Regressar ao Menu Principal"; break;
+            case "ES": backmenu.text = "Volver al menú principal"; break;
+            case "DE": backmenu.text = "Zurück zum Hauptmenü"; break;
+            case "SK": backmenu.text = "Návrat do hlavného menu"; break;
+            default: backmenu.text = "Back to Main Menu"; break;
+        }
+
+        ApplyLanguage();
         // Start with the first dialogue
         StartDialogue();
+    }
+
+    private void ApplyLanguage()
+    {
+        switch (Language.Current)
+        {
+            case "PT": dialogues = dialogues_PT; break;
+            case "ES": dialogues = dialogues_ES; break;
+            case "DE": dialogues = dialogues_DE; break;
+            case "SK": dialogues = dialogues_SK; break;
+            default: dialogues = dialogues_EN; break;
+        }
     }
 
     public void StartDialogue()
